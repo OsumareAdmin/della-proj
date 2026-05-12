@@ -11,3 +11,14 @@ html {
 body {
   overflow-x: hidden;
 }
+
+.gradient-bg {
+  background: linear-gradient(90deg, #aa7215 0%, #d4ad68 100%);
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, #aa7215 0%, #d4ad68 100%);
+
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}

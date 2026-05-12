@@ -44,25 +44,734 @@
     <!-- Hero  -->
     <section></section>
 
-    <!-- How We Are  -->
-    <section></section>
+    <!-- Who We Are  -->
+    <section
+      id="whoweare"
+      class="w-full flex flex-col items-center justify-center px-4"
+    >
+      <!-- Text  -->
+      <div class="text-center space-y-4 md:space-y-5 w-full">
+        <h2
+          class="font-normal font-jost font-subheading text-xs sm:text-sm uppercase gradient-text p-2 md:p-0 tracking-widest"
+        >
+          With Opulence That outlasts occasions
+        </h2>
+
+        <h2
+          class="font-normal font-heading text-2xl sm:text-3xl md:text-4xl lg:text-5xl leading-snug"
+        >
+          Your
+          <span
+            class="gradient-text font-pinyon text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-italicheading"
+          >
+            Love </span
+          >Deserves the
+          <span
+            class="gradient-text font-pinyon text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-italicheading"
+          >
+            Grandest Stage.
+          </span>
+        </h2>
+        <h2
+          class="font-light text-sm sm:text-base md:text-lg text-black/70 font-subheading mx-auto leading-relaxed"
+        >
+          At Della Resorts, every wedding is personal, every detail
+          intentional,crafted so you experience the day exactly as you always
+          imagined it.
+        </h2>
+      </div>
+
+      <!-- SCROLL IMAGES  -->
+      <div class="overflow-hidden whitespace-nowrap mt-6 w-full max-w-360">
+        <div class="scroll-container flex gap-4 sm:gap-6">
+          <img
+            src="./assets/Testimonials/Rectangle21.png"
+            class="w-40 sm:w-48 md:w-60 shrink-0"
+          />
+          <img
+            src="./assets/Testimonials/Rectangle22.png"
+            class="w-40 sm:w-48 md:w-60 shrink-0"
+          />
+          <img
+            src="./assets/Testimonials/Rectangle23.png"
+            class="w-40 sm:w-48 md:w-60 shrink-0"
+          />
+          <img
+            src="./assets/Testimonials/Rectangle24.png"
+            class="w-40 sm:w-48 md:w-60 shrink-0"
+          />
+          <img
+            src="./assets/Testimonials/Rectangle25.png"
+            class="w-40 sm:w-48 md:w-60 shrink-0"
+          />
+
+          <!-- duplicate  -->
+          <img
+            src="./assets/Testimonials/Rectangle21.png"
+            class="w-40 sm:w-48 md:w-60 shrink-0"
+          />
+          <img
+            src="./assets/Testimonials/Rectangle22.png"
+            class="w-40 sm:w-48 md:w-60 shrink-0"
+          />
+          <img
+            src="./assets/Testimonials/Rectangle23.png"
+            class="w-40 sm:w-48 md:w-60 shrink-0"
+          />
+          <img
+            src="./assets/Testimonials/Rectangle24.png"
+            class="w-40 sm:w-48 md:w-60 shrink-0"
+          />
+          <img
+            src="./assets/Testimonials/Rectangle25.png"
+            class="w-40 sm:w-48 md:w-60 shrink-0"
+          />
+        </div>
+      </div>
+    </section>
 
     <!-- Venues  -->
-    <section></section>
+    <section class="px-4 sm:px-6 md:px-10 lg:px-16 xl:px-[135px]" id="venues">
+      <!-- Top Section -->
+      <div class="flex justify-between items-start mb-6">
+        <div>
+          <p class="text-xs tracking-[4px] text-[#C9A14A] mb-2">
+            SPACES THAT SPEAK FOR THEMSELVES
+          </p>
 
-    <!-- Count  -->
-    <section></section>
+          <h2 class="text-black text-3xl md:text-5xl font-semibold">
+            <span
+              class="text-[45px] font-italicheading font-pinyon gradient-text"
+            >
+              Every Venue,
+            </span>
+            A Stage for Your Story
+          </h2>
+        </div>
+      </div>
 
-    <!-- Gallery  -->
-    <section></section>
+      <!-- Description + Tabs -->
+      <div
+        class="flex flex-col lg:flex-row lg:justify-between lg:items-center gap-6 lg:gap-8 mb-6 lg:mb-8"
+      >
+        <p class="text-gray-500 font-jost">
+          Nestled across 50 acres of lush landscape, our venues range from grand
+          celebration lawns to dramatic cave settings. Each one designed to fit
+          your vision.
+        </p>
 
-    <!-- Testimonials  -->
-    <section></section>
+        <!-- Tabs -->
+        <div class="flex gap-3 mt-2">
+          <button
+            id="indoorBtn"
+            class="px-8 py-3 text-sm font-jost border transition cursor-pointer gradient-bg text-white"
+          >
+            Indoor
+          </button>
 
-    <!-- Why Choose Us -->
-    <section></section>
+          <button
+            id="outdoorBtn"
+            class="px-8 py-3 text-sm border font-jost transition cursor-pointer border-gradient-bg gradient-text"
+          >
+            Outdoor
+          </button>
+        </div>
+      </div>
 
-    <!-- Footer  -->
-    <section></section>
+      <!-- Slider -->
+      <div class="relative overflow-hidden">
+        <!-- Image -->
+        <img
+          id="venueImage"
+          src="./assets/Venues/ballroom.jpg"
+          alt="Ballroom"
+          class="w-full h-[500px] object-cover"
+        />
+
+        <!-- Gradient Overlay -->
+        <div
+          class="absolute inset-0 bg-linear-to-t from-black/70 via-black/30 to-transparent"
+        ></div>
+
+        <!-- Center Content -->
+        <div
+          class="absolute bottom-16 left-1/2 -translate-x-1/2 text-center text-white"
+        >
+          <p
+            id="venueType"
+            class="text-sm font-normal tracking-[3px] uppercase opacity-80"
+          >
+            indoor
+          </p>
+
+          <h3 id="venueTitle" class="text-xl font-heading font-medium my-2.5">
+            Ballroom
+          </h3>
+
+          <a
+            id="venueLink"
+            href="/#"
+            class="bg-black py-3 px-6 flex justify-center gap-2 cursor-pointer"
+          >
+            <span class="text-sm flex items-center cursor-pointer">
+              View Details <span>›</span>
+            </span>
+          </a>
+        </div>
+
+        <!-- Left Arrow -->
+        <button
+          id="prevBtn"
+          class="absolute cursor-pointer text-2xl left-6 bottom-1/4 -translate-y-1/2 w-10 h-10 gradient-text rounded-full flex items-center justify-center text-black"
+        >
+          ‹
+        </button>
+
+        <!-- Right Arrow -->
+        <button
+          id="nextBtn"
+          class="absolute cursor-pointer text-2xl gradient-text right-6 bottom-1/4 -translate-y-1/2 w-10 h-10 rounded-full flex items-center justify-center text-black"
+        >
+          ›
+        </button>
+
+        <!-- Dots -->
+        <div
+          id="dotsContainer"
+          class="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2"
+        ></div>
+      </div>
+    </section>
+
+    <!-- Count -->
+    <section
+      class="flex flex-col md:flex-row gap-10 md:gap-0 items-center justify-around py-10 max-w-[1440px] w-full"
+    >
+      <!-- Item 1 -->
+      <div
+        class="flex flex-col items-center gap-3 md:gap-5 font-jost gradient-text"
+      >
+        <div class="flex items-center font-semibold text-6xl font-heading">
+          <span class="counter" data-target="300"> 0 </span>
+
+          <span>+</span>
+        </div>
+
+        <p class="text-2xl font-subheading tracking-widest">LUXURY ROOMS</p>
+      </div>
+
+      <!-- Item 2 -->
+      <div
+        class="flex flex-col items-center gap-3 md:gap-5 font-jost gradient-text"
+      >
+        <div class="flex items-center font-semibold text-6xl font-heading">
+          <span class="counter" data-target="100"> 0 </span>
+
+          <span>%</span>
+        </div>
+
+        <p
+          class="text-2xl font-subheading tracking-widest font-jost gradient-text"
+        >
+          SATISFACTION
+        </p>
+      </div>
+
+      <!-- Item 3 -->
+      <div
+        class="flex flex-col items-center gap-3 md:gap-5 font-jost gradient-text"
+      >
+        <div class="flex items-center font-semibold text-6xl font-heading">
+          <span class="counter" data-target="20"> 0 </span>
+
+          <span>+</span>
+        </div>
+
+        <p
+          class="text-2xl font-subheading tracking-widest font-jost gradient-text"
+        >
+          WEDDING VENUES
+        </p>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="w-full max-w-[1440px]">
+      <!-- Header -->
+      <header class="max-sm:px-6 flex flex-col gap-2">
+        <h3
+          class="uppercase font-subheading gradient-text font-jost max-sm:text-xs tracking-[32%] max-sm:tracking-[16%] text-center"
+        >
+          Where Love, at Last, Comes into its Fullness
+        </h3>
+
+        <h2 class="font-noto text-center text-3xl md:text-5xl">
+          A Canvas of Occasions Crafted
+
+          <span class="font-italicheading font-pinyon gradient-text">
+            The Della Way
+          </span>
+        </h2>
+      </header>
+
+      <!-- Gallery -->
+      <main class="p-7 flex flex-col gap-7">
+        <!-- Upper Row -->
+        <div class="upper flex gap-7 w-full overflow-x-scroll hide-scrollbar">
+          <div
+            class="bg-black w-65 h-[290px] transition-all duration-300 hover:w-[570px] shrink-0"
+          >
+            <img
+              src="./assets/gallery/upper1.jpg"
+              class="w-full h-full object-cover"
+              alt="Gallery Image"
+            />
+          </div>
+
+          <div
+            class="bg-black w-65 h-[290px] transition-all duration-300 hover:w-[570px] shrink-0"
+          >
+            <img
+              src="./assets/gallery/upper2.png"
+              class="w-full h-full object-cover"
+              alt="Gallery Image"
+            />
+          </div>
+
+          <div
+            class="bg-black w-65 h-[290px] transition-all duration-300 hover:w-[570px] shrink-0"
+          >
+            <img
+              src="./assets/gallery/upper3.jpg"
+              class="w-full h-full object-cover"
+              alt="Gallery Image"
+            />
+          </div>
+
+          <div
+            class="bg-black w-65 h-[290px] transition-all duration-300 hover:w-[570px] shrink-0"
+          >
+            <img
+              src="./assets/gallery/upper4.jpg"
+              class="w-full h-full object-cover"
+              alt="Gallery Image"
+            />
+          </div>
+
+          <div
+            class="bg-black w-65 h-[290px] transition-all duration-300 hover:w-[570px] shrink-0"
+          >
+            <img
+              src="./assets/gallery/upper1.jpg"
+              class="w-full h-full object-cover"
+              alt="Gallery Image"
+            />
+          </div>
+
+          <div
+            class="bg-black w-65 h-[290px] transition-all duration-300 hover:w-[570px] shrink-0"
+          >
+            <img
+              src="./assets/gallery/upper2.png"
+              class="w-full h-full object-cover"
+              alt="Gallery Image"
+            />
+          </div>
+
+          <div
+            class="bg-black w-65 h-[290px] transition-all duration-300 hover:w-[570px] shrink-0"
+          >
+            <img
+              src="./assets/gallery/upper3.jpg"
+              class="w-full h-full object-cover"
+              alt="Gallery Image"
+            />
+          </div>
+
+          <div
+            class="bg-black w-65 h-[290px] transition-all duration-300 hover:w-[570px] shrink-0"
+          >
+            <img
+              src="./assets/gallery/upper4.jpg"
+              class="w-full h-full object-cover"
+              alt="Gallery Image"
+            />
+          </div>
+        </div>
+
+        <!-- Lower Row -->
+        <div class="lower flex gap-7 w-full overflow-x-scroll hide-scrollbar">
+          <div class="bg-black w-[570px] h-[290px] shrink-0">
+            <img
+              src="./assets/gallery/lower1.jpg"
+              class="w-full h-full object-cover"
+              alt="Gallery Image"
+            />
+          </div>
+
+          <div class="bg-black w-[570px] h-[290px] shrink-0">
+            <img
+              src="./assets/gallery/lower2.jpg"
+              class="w-full h-full object-cover"
+              alt="Gallery Image"
+            />
+          </div>
+
+          <div class="bg-black w-[570px] h-[290px] shrink-0">
+            <img
+              src="./assets/gallery/lower3.jpg"
+              class="w-full h-full object-cover"
+              alt="Gallery Image"
+            />
+          </div>
+        </div>
+      </main>
+    </section>
+
+    <!-- Testimonials -->
+    <section
+      class="relative px-4 sm:px-6 md:px-10 lg:px-16 xl:px-[135px] py-10 md:py-16 xl:py-20"
+      style="
+        background-image: url(./assets/Venues/ashem-vohu.png);
+        background-size: cover;
+        background-position: center;
+      "
+    >
+      <!-- Overlay -->
+      <div class="absolute inset-0 bg-black opacity-70 z-10"></div>
+
+      <!-- Content -->
+      <div
+        class="relative w-full z-20 grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-6 lg:gap-8 px-4 sm:px-6 lg:px-0"
+      >
+        <!-- Left Content -->
+        <div class="lg:col-span-4 p-6 flex flex-col justify-center">
+          <h1
+            class="text-2xl xl:text-5xl font-medium xl:leading-16 font-heading text-white mb-6"
+          >
+            They Said
+
+            <span class="text-5xl font-italicheading font-pinyon gradient-text">
+              Yes.
+            </span>
+
+            We Took Care of
+
+            <span class="text-5xl font-italicheading font-pinyon gradient-text">
+              the Rest.
+            </span>
+          </h1>
+
+          <p
+            class="text-base xl:text-lg leading-relaxed text-white font-light mt-6 font-jost"
+          >
+            From the very first conversation to the last dance, those who
+            celebrated with us share what it truly felt like.
+          </p>
+        </div>
+
+        <!-- Right Gallery -->
+        <div class="lg:col-span-8">
+          <div
+            class="flex flex-col md:flex-row gap-4 md:gap-6 w-full h-auto md:h-[420px]"
+          >
+            <!-- Card 1 -->
+            <div
+              class="video-card group relative flex-1 md:hover:flex-[3] transition-all duration-500 overflow-hidden cursor-pointer h-[220px] md:h-full"
+              data-video="./assets/samplevideo.mp4"
+            >
+              <img
+                class="w-full h-full object-cover"
+                alt=""
+                src="./assets/Testimonials/event8.jpg"
+              />
+
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"
+              ></div>
+
+              <!-- <div class="absolute inset-0 flex items-center justify-center">
+                <img alt="" src="./assets/Testimonials/event8.jpg" />
+              </div> -->
+
+              <div
+                class="absolute bottom-5 left-5 text-white text-sm font-semibold"
+              >
+                Rohan & Aditi
+              </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div
+              class="video-card group relative flex-1 md:hover:flex-[3] transition-all duration-500 overflow-hidden cursor-pointer h-[220px] md:h-full"
+              data-video="./assets/samplevideo.mp4"
+            >
+              <img
+                class="w-full h-full object-cover"
+                alt=""
+                src="./assets/Testimonials/event7.png"
+              />
+
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"
+              ></div>
+
+              <!-- <div class="absolute inset-0 flex items-center justify-center">
+                <img alt="" src="./assets/Testimonials/event7.png" />
+              </div> -->
+
+              <div
+                class="absolute bottom-5 left-5 text-white text-sm font-semibold"
+              >
+                Rohan & Aditi
+              </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div
+              class="video-card group relative flex-1 md:hover:flex-[3] transition-all duration-500 overflow-hidden cursor-pointer h-[220px] md:h-full"
+              data-video="./assets/samplevideo.mp4"
+            >
+              <img
+                class="w-full h-full object-cover"
+                alt=""
+                src="./assets/Testimonials/Rectangle22.png"
+              />
+
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"
+              ></div>
+
+              <!-- <div class="absolute inset-0 flex items-center justify-center">
+                <img alt="" src="./assets/Testimonials/Rectangle23.png" />
+              </div> -->
+
+              <div
+                class="absolute bottom-5 left-5 text-white text-sm font-semibold"
+              >
+                Arjun & Priya
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Video Popup -->
+    <div
+      id="videoPopup"
+      class="fixed inset-0 bg-black/90 hidden items-center justify-center z-[9999]"
+    >
+      <video
+        id="popupVideo"
+        class="max-h-[80%] max-w-[90%]"
+        controls
+        autoplay
+      ></video>
+
+      <button
+        id="closePopup"
+        class="absolute top-10 right-10 text-white text-3xl"
+      >
+        ✕
+      </button>
+    </div>
+
+    <!-- Why Choose Us Section -->
+    <section class="max-w-[1440px] mx-auto px-10 mb-20" id="whychooseus">
+      <aside class="flex items-center justify-center w-full">
+        <div class="text-center space-y-6 w-full">
+          <!-- Top Subheading -->
+          <p
+            class="font-normal font-jost gradient-text text-xs sm:text-sm uppercase tracking-widest"
+          >
+            So, Why Settle for the Ordinary ?
+          </p>
+
+          <!-- Main Heading -->
+          <div class="space-y-3 sm:space-y-4 md:space-y-5">
+            <h2
+              class="font-normal text-2xl sm:text-3xl md:text-4xl lg:text-5xl"
+            >
+              Because Any Venue Can Host.
+            </h2>
+
+            <h2
+              class="font-normal text-2xl sm:text-3xl md:text-4xl lg:text-5xl"
+            >
+              Only Della
+
+              <span
+                class="font-normal text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-italicheading font-pinyon gradient-text"
+              >
+                Can Transform.
+              </span>
+            </h2>
+          </div>
+
+          <!-- Description -->
+          <p
+            class="font-light text-sm sm:text-base md:text-lg text-black/70 font-subheading mx-auto leading-relaxed font-jost"
+          >
+            Hosting is easy. Transforming takes vision, craft and an obsession
+            with excellence—three things Della has spent decades perfecting.
+          </p>
+
+          <!-- Features Grid -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-y-10 gap-x-16 mt-6">
+            <!-- Item 1 -->
+            <div>
+              <h4
+                class="font-semibold text-lg sm:text-xl md:text-2xl font-heading"
+              >
+                The Sublime
+              </h4>
+
+              <p
+                class="font-light text-xs sm:text-sm font-subheading text-black/70 mt-2"
+              >
+                Venues that transcend architecture stages for living mythology.
+              </p>
+            </div>
+
+            <!-- Item 2 -->
+            <div>
+              <h4
+                class="font-semibold text-lg sm:text-xl md:text-2xl font-heading"
+              >
+                Flawless By Design
+              </h4>
+
+              <p
+                class="font-light text-xs sm:text-sm font-subheading text-black/70 mt-2"
+              >
+                2,000+ staff trained in the art of invisible excellence.
+              </p>
+            </div>
+
+            <!-- Item 3 -->
+            <div>
+              <h4
+                class="font-semibold text-lg sm:text-xl md:text-2xl font-heading"
+              >
+                All Honoured
+              </h4>
+
+              <p
+                class="font-light text-xs sm:text-sm font-subheading text-black/70 mt-2"
+              >
+                Suites ensuring every guest awakens to the same standard of
+                luxury.
+              </p>
+            </div>
+
+            <!-- Item 4 -->
+            <div>
+              <h4
+                class="font-semibold text-lg sm:text-xl md:text-2xl font-heading"
+              >
+                Your Dream Ascends
+              </h4>
+
+              <p
+                class="font-light text-xs sm:text-sm font-subheading text-black/70 mt-2"
+              >
+                From concept to ceremony, every nuance orchestrated with
+                precision.
+              </p>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black w-full">
+      <div
+        class="bg-black text-white py-8 sm:py-16 px-10 w-full space-y-10 max-w-[1440px] mx-auto"
+      >
+        <aside
+          class="w-full grid grid-cols-7 max-xl:grid-rows-2 max-xl:grid-cols-4 max-sm:grid-cols-1 max-sm:gap-4 justify-between items-center px-4 sm:px-8 lg:px-10 py-8 text-center"
+        >
+          <!-- Logo -->
+          <div
+            class="col-span-1 max-xl:row-span-2 flex justify-center md:justify-start shrink-0"
+          >
+            <img
+              src="./assets/della-wedding-new-logo-black.png"
+              alt="Della Weddings Logo"
+              class="w-20 sm:w-24 xl:w-28 h-auto"
+            />
+          </div>
+
+          <!-- First Links -->
+          <a href="#home" class="max-xl:row-span-1">
+            <h4
+              class="font-bold text-sm text-center md:text-left sm:text-base md:text-lg lg:text-xl text-nowrap overflow-hidden text-ellipsis cursor-pointer font-footer hover:opacity-80 transition"
+            >
+              Home
+            </h4>
+          </a>
+
+          <a href="#whoweare" class="max-xl:row-span-1">
+            <h4
+              class="font-bold text-sm text-center md:text-left sm:text-base md:text-lg lg:text-xl text-nowrap overflow-hidden text-ellipsis cursor-pointer font-footer hover:opacity-80 transition"
+            >
+              Who We Are
+            </h4>
+          </a>
+
+          <a href="#venues" class="max-xl:row-span-1">
+            <h4
+              class="font-bold text-sm text-center md:text-left sm:text-base md:text-lg lg:text-xl text-nowrap overflow-hidden text-ellipsis cursor-pointer font-footer hover:opacity-80 transition"
+            >
+              Venues
+            </h4>
+          </a>
+
+          <!-- Second Links -->
+          <a href="#gallery" class="max-xl:row-span-1">
+            <h4
+              class="font-bold text-sm text-center md:text-left sm:text-base md:text-lg lg:text-xl text-nowrap overflow-hidden text-ellipsis cursor-pointer font-footer hover:opacity-80 transition"
+            >
+              Gallery
+            </h4>
+          </a>
+
+          <a href="#testimonials" class="max-xl:row-span-1">
+            <h4
+              class="font-bold text-sm text-center md:text-left sm:text-base md:text-lg lg:text-xl text-nowrap overflow-hidden text-ellipsis cursor-pointer font-footer hover:opacity-80 transition"
+            >
+              Testimonials
+            </h4>
+          </a>
+
+          <a href="#whychooseus" class="max-xl:row-span-1">
+            <h4
+              class="font-bold text-sm text-center md:text-left sm:text-base md:text-lg lg:text-xl text-nowrap overflow-hidden text-ellipsis cursor-pointer font-footer hover:opacity-80 transition"
+            >
+              Why Choose Us
+            </h4>
+          </a>
+        </aside>
+
+        <hr class="my-6 border-gray-700 mx-4 sm:mx-10" />
+
+        <div
+          class="text-center text-xs sm:text-sm font-normal pt-10 px-4 font-footer-small space-y-2"
+        >
+          <p>2026 Della Group. All Right Reserved.</p>
+
+          <p>
+            Thoughtfully Curated & Marketed By
+            <span class="font-bold text-sm font-footer-small"> Osumare </span>
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./js/venues.js"></script>
+    <script src="./js/count.js"></script>
+    <script src="./js//testimonials.js"></script>
   </body>
 </html>
