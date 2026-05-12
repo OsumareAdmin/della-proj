@@ -1,0 +1,44 @@
+<svg
+                  class="block"
+                  width="12"
+                  height="12"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <defs>
+                    <linearGradient
+                      id="goldGradient"
+                      x1="0"
+                      y1="14"
+                      x2="28"
+                      y2="14"
+                      gradientUnits="userSpaceOnUse"
+                    >
+                      <stop stop-color="#D4AD68" />
+                      <stop offset="1" stop-color="#AA7215" />
+                    </linearGradient>
+                  </defs>
+
+                  <rect
+                    y="5"
+                    width="28"
+                    height="2.5"
+                    rx="1.25"
+                    fill="url(#goldGradient)"
+                  />
+                  <rect
+                    y="12.75"
+                    width="28"
+                    height="2.5"
+                    rx="1.25"
+                    fill="url(#goldGradient)"
+                  />
+                  <rect
+                    y="20.5"
+                    width="28"
+                    height="2.5"
+                    rx="1.25"
+                    fill="url(#goldGradient)"
+                  />
+                </svg>
