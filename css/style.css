@@ -23,6 +23,50 @@ body {
   -webkit-text-fill-color: transparent;
 }
 
+
+
+.dark-bg{
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.72) 100%);
+
+}
+
+.about-hero-bg{
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.72) -68.03%, rgba(0, 0, 0, 0) 100%);
+}
+
+.count-bg{
+  background: 
+radial-gradient(57.83% 477.75% at 50% 50%, rgba(246, 200, 124, 0.09) 60%, rgba(246, 200, 124, 0) 100%) /* warning: gradient uses a rotation that is not supported by CSS and may not behave as expected */;
+
+}
+
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.hide-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;     /* Firefox */
+}
+
+
+.scroll-container {
+  width: max-content;
+  animation: autoScroll 20s linear infinite;
+}
+
+@keyframes autoScroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+
 .scroll-container {
   width: max-content;
   animation: scrollImages 20s linear infinite;

@@ -1,0 +1,341 @@
+<!-- about.html -->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Venue Details</title>
+
+    <!-- Google fonts  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Jost:wght@100..900&family=Noto+Sans+Display:wght@100..900&family=Pinyon+Script&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind CDN Link  -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Tailwind Config  -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              manrope: ["Manrope", "sans-serif"],
+              jost: ["Jost", "sans-serif"],
+              noto: ["Noto Sans Display", "sans-serif"],
+              pinyon: ["Pinyon Script", "cursive"],
+            },
+            colors: {
+              primary: "#AA7215",
+              secondary: "#D4AD68",
+            },
+          },
+        },
+      };
+    </script>
+
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+
+  <body class="bg-white">
+    <!-- MAIN CONTAINER -->
+    <div class="w-full flex flex-col gap-10">
+      <!-- HERO -->
+      <section
+        class="w-full h-screen relative flex p-20 max-lg:px-10 max-sm:px-6"
+      >
+        <!-- Overlay -->
+        <div
+          class="absolute top-0 left-0 w-full h-full about-hero-bg z-10"
+        ></div>
+
+        <!-- Hero Image -->
+        <img
+          id="heroImage"
+          src=""
+          class="absolute top-0 left-0 w-full h-full object-cover"
+          alt=""
+        />
+
+        <!-- Breadcrumb -->
+        <div
+          id="breadcrumb"
+          class="relative font-jost tracking-[32%] z-20 uppercase font-semibold text-xl text-white"
+        >
+          Home > Ballroom
+        </div>
+      </section>
+
+      <!-- TITLE SECTION -->
+      <section class="px-20 max-lg:px-10 max-sm:px-6">
+        <h3
+          id="venueType"
+          class="uppercase tracking-[0.32em] gradient-text text-center"
+        >
+          Indoor
+        </h3>
+
+        <h1 id="venueTitle" class="text-center text-5xl font-semibold mt-4">
+          Ballroom
+        </h1>
+
+        <p
+          id="venueDescription"
+          class="text-center text-gray-500 mt-6 max-w-4xl mx-auto"
+        >
+          Venue description here...
+        </p>
+      </section>
+
+      <!-- DETAILS -->
+      <section
+        class="grid grid-cols-4 gap-6 px-20 max-lg:px-10 max-sm:px-6 max-md:grid-cols-2 max-sm:grid-cols-1"
+      >
+        <!-- Capacity -->
+        <div class="flex flex-col gap-6">
+          <h3 class="text-2xl font-semibold">Capacity</h3>
+
+          <div id="capacityContainer" class="flex flex-col gap-4"></div>
+        </div>
+
+        <!-- Ideal For -->
+        <div class="flex flex-col gap-6">
+          <h3 class="text-2xl font-semibold">Ideal For</h3>
+
+          <div id="idealForContainer" class="flex flex-col gap-4"></div>
+        </div>
+
+        <!-- Location -->
+        <div class="flex flex-col gap-6">
+          <h3 class="text-2xl font-semibold">Location</h3>
+
+          <div class="flex gap-3 items-center">
+            <img src="./assets/Details/location.svg" class="w-4 h-4" alt="" />
+
+            <span id="venueLocation"></span>
+          </div>
+        </div>
+
+        <!-- Contact -->
+        <div class="flex flex-col gap-6">
+          <h3 class="text-2xl font-semibold">Contact</h3>
+
+          <div class="flex gap-3 items-center">
+            <img src="./assets/Details/contact.svg" class="w-4 h-4" alt="" />
+
+            <span id="venueContact"></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- GALLERY -->
+      <section
+        id="galleryContainer"
+        class="grid grid-cols-4 md:grid-rows-2 gap-5 px-20 max-lg:px-10 max-sm:px-6"
+      ></section>
+
+      <!-- BOTTOM CTA -->
+      <section
+        class="px-20 max-lg:px-10 pb-10 max-sm:px-6 flex flex-col gap-6 items-center justify-center"
+      >
+        <h2 class="text-4xl font-noto text-center md:w-1/2">
+          Experience
+          <span class="gradient-text font-pinyon">
+            luxury, scale, and flawless execution
+          </span>
+          all in one iconic venue.
+        </h2>
+
+        <div class="flex gap-6">
+          <!-- Back -->
+          <button
+            onclick="window.location.href = 'index.html'"
+            class="border border-[#D4AD68] px-6 py-3"
+          >
+            <span class="gradient-text">Back To Home</span>
+          </button>
+
+          <!-- Plan -->
+          <button class="plan-wedding-btn gradient-bg text-white px-6 py-3">
+            Plan My Wedding
+          </button>
+        </div>
+
+        <div
+          class="form-modal hidden fixed inset-0 bg-black/20 flex items-center justify-center z-50"
+        >
+          <div
+            class="form-content bg-white w-[90%] sm:w-[70%] md:w-[50%] lg:w-[40%] max-h-[90vh] overflow-y-auto p-4 flex flex-col items-center gap-4"
+          >
+            <!-- Close -->
+            <button
+              class="close-form bg-black cursor-pointer rounded-full text-white w-8 h-8 flex items-center justify-center"
+            >
+              ✕
+            </button>
+
+            <!-- Heading -->
+            <h1 class="font-semibold font-heading text-3xl text-center">
+              Get Your Wedding Quote
+            </h1>
+
+            <!-- Form -->
+            <form
+              id="planWeddingForm"
+              class="w-full flex flex-col items-start gap-5"
+            >
+              <section
+                class="grid grid-cols-2 max-sm:grid-cols-1 gap-3 sm:gap-5 w-full"
+              >
+                <!-- Left -->
+                <div class="space-y-3">
+                  <div class="flex flex-col gap-2">
+                    <label for="name" class="font-medium text-sm">
+                      Full Name
+                    </label>
+
+                    <input
+                      type="text"
+                      id="name"
+                      maxlength="50"
+                      placeholder="Enter your full name"
+                      class="bg-pink-50 p-5 text-sm h-10 w-full outline-none"
+                    />
+                    <p id="nameError" class="text-red-500 text-xs"></p>
+                  </div>
+
+                  <div class="flex flex-col gap-2">
+                    <label for="email" class="font-medium text-sm">
+                      E-mail
+                    </label>
+
+                    <input
+                      type="email"
+                      id="email"
+                      maxlength="50"
+                      placeholder="Enter your email address"
+                      class="bg-pink-50 p-5 text-sm h-10 w-full outline-none"
+                    />
+                    <p id="emailError" class="text-red-500 text-xs"></p>
+                  </div>
+
+                  <div class="flex flex-col gap-2">
+                    <label for="budget" class="font-medium text-sm">
+                      Budget
+                    </label>
+
+                    <select
+                      id="budget"
+                      class="bg-pink-50 px-5 text-sm h-10 w-full outline-none"
+                    >
+                      <option value="" selected disabled>
+                        Select your budget
+                      </option>
+
+                      <option value="1-3L">₹1L – ₹3L</option>
+                      <option value="3-5L">₹3L – ₹5L</option>
+                      <option value="5-10L">₹5L – ₹10L</option>
+                      <option value="10-20L">₹10L – ₹20L</option>
+                      <option value="20L+">₹20L+</option>
+                    </select>
+                    <p id="budgetError" class="text-red-500 text-xs"></p>
+                  </div>
+                </div>
+
+                <!-- Right -->
+                <div class="space-y-3">
+                  <div class="flex flex-col gap-2">
+                    <label for="phone" class="font-medium text-sm">
+                      Phone
+                    </label>
+
+                    <input
+                      type="tel"
+                      id="phone"
+                      maxlength="10"
+                      placeholder="9876543210"
+                      class="bg-pink-50 p-5 text-sm h-10 w-full outline-none"
+                    />
+                    <p id="phoneError" class="text-red-500 text-xs"></p>
+                  </div>
+
+                  <div class="flex flex-col gap-2">
+                    <label for="weddingDate" class="font-medium text-sm">
+                      Wedding Date
+                    </label>
+
+                    <input
+                      type="date"
+                      id="weddingDate"
+                      class="bg-pink-50 p-5 text-sm h-10 w-full outline-none"
+                    />
+                    <p id="weddingDateError" class="text-red-500 text-xs"></p>
+                  </div>
+
+                  <div class="flex flex-col gap-2">
+                    <label for="guests" class="font-medium text-sm">
+                      No. of Guests
+                    </label>
+
+                    <select
+                      id="guests"
+                      class="bg-pink-50 px-5 text-sm h-10 w-full outline-none"
+                    >
+                      <option value="" selected disabled>
+                        Select number of guests
+                      </option>
+
+                      <option value="50">Below 50</option>
+                      <option value="100">50 – 100</option>
+                      <option value="200">100 – 200</option>
+                      <option value="300">200 – 300</option>
+                      <option value="500">300+</option>
+                    </select>
+                    <p id="guestsError" class="text-red-500 text-xs"></p>
+                  </div>
+                </div>
+              </section>
+
+              <!-- Message -->
+              <div class="flex flex-col gap-2 w-full">
+                <label for="message" class="font-medium text-sm">
+                  Message
+                </label>
+
+                <textarea
+                  id="message"
+                  rows="4"
+                  maxlength="200"
+                  placeholder="Tell us about your wedding vision..."
+                  class="bg-pink-50 p-5 text-sm w-full outline-none resize-none"
+                ></textarea>
+                <p id="messageError" class="text-red-500 text-xs"></p>
+              </div>
+
+              <!-- Submit -->
+              <div class="flex justify-center w-full">
+                <button
+                  type="submit"
+                  class="bg-black px-4 py-2 flex items-center justify-center gap-2"
+                >
+                  <span class="gradient-text"> Get My Wedding Quote </span>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- JS -->
+    <script src="./js/venueData.js"></script>
+    <script src="./js/about.js"></script>
+    <script src="./js/hero.js"></script>
+  </body>
+</html>
