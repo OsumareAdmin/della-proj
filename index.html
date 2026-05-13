@@ -49,14 +49,13 @@
       id="whoweare"
       class="w-full flex flex-col items-center justify-center px-4"
     >
-      <!-- Text  -->
+      <!-- Text -->
       <div class="text-center space-y-4 md:space-y-5 w-full">
         <h2
           class="font-normal font-jost font-subheading text-xs sm:text-sm uppercase gradient-text p-2 md:p-0 tracking-widest"
         >
           With Opulence That outlasts occasions
         </h2>
-
         <h2
           class="font-normal font-heading text-2xl sm:text-3xl md:text-4xl lg:text-5xl leading-snug"
         >
@@ -80,9 +79,8 @@
           imagined it.
         </h2>
       </div>
-
       <!-- SCROLL IMAGES  -->
-      <div class="overflow-hidden whitespace-nowrap mt-6 w-full max-w-360">
+      <div class="overflow-hidden mt-6 w-full max-w-360">
         <div class="scroll-container flex gap-4 sm:gap-6">
           <img
             src="./assets/Testimonials/Rectangle21.png"
@@ -105,7 +103,7 @@
             class="w-40 sm:w-48 md:w-60 shrink-0"
           />
 
-          <!-- duplicate  -->
+          <!-- duplicate -->
           <img
             src="./assets/Testimonials/Rectangle21.png"
             class="w-40 sm:w-48 md:w-60 shrink-0"
@@ -430,6 +428,7 @@
 
     <!-- Testimonials -->
     <section
+      id="testimonials"
       class="relative px-4 sm:px-6 md:px-10 lg:px-16 xl:px-[135px] py-10 md:py-16 xl:py-20"
       style="
         background-image: url(./assets/Venues/ashem-vohu.png);
@@ -438,14 +437,14 @@
       "
     >
       <!-- Overlay -->
-      <div class="absolute inset-0 bg-black opacity-70 z-10"></div>
+      <div class="absolute inset-0 bg-black/70 z-10"></div>
 
       <!-- Content -->
       <div
-        class="relative w-full z-20 grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-6 lg:gap-8 px-4 sm:px-6 lg:px-0"
+        class="relative z-20 grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-6 lg:gap-8"
       >
         <!-- Left Content -->
-        <div class="lg:col-span-4 p-6 flex flex-col justify-center">
+        <div class="lg:col-span-4 p-2 md:p-6 flex flex-col justify-center">
           <h1
             class="text-2xl xl:text-5xl font-medium xl:leading-16 font-heading text-white mb-6"
           >
@@ -477,25 +476,37 @@
           >
             <!-- Card 1 -->
             <div
-              class="video-card group relative flex-1 md:hover:flex-[3] transition-all duration-500 overflow-hidden cursor-pointer h-[220px] md:h-full"
+              class="video-card group relative flex-1 md:hover:flex-[3] overflow-hidden cursor-pointer h-[220px] md:h-full"
               data-video="./assets/samplevideo.mp4"
             >
               <img
-                class="w-full h-full object-cover"
-                alt=""
+                class="video-image w-full h-full object-cover"
                 src="./assets/Testimonials/event8.jpg"
+                alt="Wedding Video"
               />
 
+              <!-- Overlay -->
               <div
-                class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"
+                class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent"
               ></div>
 
-              <!-- <div class="absolute inset-0 flex items-center justify-center">
-                <img alt="" src="./assets/Testimonials/event8.jpg" />
-              </div> -->
+              <!-- Play Button -->
+              <div class="play-wrapper">
+                <div class="play-btn gradient-bg">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="white"
+                    class="w-7 h-7 ml-1"
+                  >
+                    <path d="M8 5.14v14l11-7-11-7z" />
+                  </svg>
+                </div>
+              </div>
 
+              <!-- Text -->
               <div
-                class="absolute bottom-5 left-5 text-white text-sm font-semibold"
+                class="absolute bottom-5 left-5 text-white text-sm md:text-base font-semibold z-20"
               >
                 Rohan & Aditi
               </div>
@@ -503,25 +514,34 @@
 
             <!-- Card 2 -->
             <div
-              class="video-card group relative flex-1 md:hover:flex-[3] transition-all duration-500 overflow-hidden cursor-pointer h-[220px] md:h-full"
+              class="video-card group relative flex-1 md:hover:flex-[3] overflow-hidden cursor-pointer h-[220px] md:h-full"
               data-video="./assets/samplevideo.mp4"
             >
               <img
-                class="w-full h-full object-cover"
-                alt=""
+                class="video-image w-full h-full object-cover"
                 src="./assets/Testimonials/event7.png"
+                alt="Wedding Video"
               />
 
               <div
-                class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"
+                class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent"
               ></div>
 
-              <!-- <div class="absolute inset-0 flex items-center justify-center">
-                <img alt="" src="./assets/Testimonials/event7.png" />
-              </div> -->
+              <div class="play-wrapper">
+                <div class="play-btn gradient-bg">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="white"
+                    class="w-7 h-7 ml-1"
+                  >
+                    <path d="M8 5.14v14l11-7-11-7z" />
+                  </svg>
+                </div>
+              </div>
 
               <div
-                class="absolute bottom-5 left-5 text-white text-sm font-semibold"
+                class="absolute bottom-5 left-5 text-white text-sm md:text-base font-semibold z-20"
               >
                 Rohan & Aditi
               </div>
@@ -529,25 +549,34 @@
 
             <!-- Card 3 -->
             <div
-              class="video-card group relative flex-1 md:hover:flex-[3] transition-all duration-500 overflow-hidden cursor-pointer h-[220px] md:h-full"
+              class="video-card group relative flex-1 md:hover:flex-[3] overflow-hidden cursor-pointer h-[220px] md:h-full"
               data-video="./assets/samplevideo.mp4"
             >
               <img
-                class="w-full h-full object-cover"
-                alt=""
+                class="video-image w-full h-full object-cover"
                 src="./assets/Testimonials/Rectangle22.png"
+                alt="Wedding Video"
               />
 
               <div
-                class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"
+                class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent"
               ></div>
 
-              <!-- <div class="absolute inset-0 flex items-center justify-center">
-                <img alt="" src="./assets/Testimonials/Rectangle23.png" />
-              </div> -->
+              <div class="play-wrapper">
+                <div class="play-btn gradient-bg">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="white"
+                    class="w-7 h-7 ml-1"
+                  >
+                    <path d="M8 5.14v14l11-7-11-7z" />
+                  </svg>
+                </div>
+              </div>
 
               <div
-                class="absolute bottom-5 left-5 text-white text-sm font-semibold"
+                class="absolute bottom-5 left-5 text-white text-sm md:text-base font-semibold z-20"
               >
                 Arjun & Priya
               </div>
@@ -622,7 +651,7 @@
             <!-- Item 1 -->
             <div>
               <h4
-                class="font-semibold text-lg sm:text-xl md:text-2xl font-heading"
+                class="font-semibold text-lg sm:text-xl md:text-2xl font-heading gradient-text"
               >
                 The Sublime
               </h4>
@@ -637,7 +666,7 @@
             <!-- Item 2 -->
             <div>
               <h4
-                class="font-semibold text-lg sm:text-xl md:text-2xl font-heading"
+                class="font-semibold text-lg sm:text-xl md:text-2xl font-heading gradient-text"
               >
                 Flawless By Design
               </h4>
@@ -652,7 +681,7 @@
             <!-- Item 3 -->
             <div>
               <h4
-                class="font-semibold text-lg sm:text-xl md:text-2xl font-heading"
+                class="font-semibold text-lg sm:text-xl md:text-2xl font-heading gradient-text"
               >
                 All Honoured
               </h4>
@@ -668,7 +697,7 @@
             <!-- Item 4 -->
             <div>
               <h4
-                class="font-semibold text-lg sm:text-xl md:text-2xl font-heading"
+                class="font-semibold text-lg sm:text-xl md:text-2xl font-heading gradient-text"
               >
                 Your Dream Ascends
               </h4>
