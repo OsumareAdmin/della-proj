@@ -40,228 +40,269 @@
 
     <link rel="stylesheet" href="./css/style.css" />
   </head>
-  <body class="flex flex-col items-center gap-20">
-    <!-- Hero  -->
-    <section class="w-full">
-      <section class="h-screen min-h-[500px] relative w-full hero">
-        <!-- Video -->
-        <video
-          autoplay
-          muted
-          playsinline
-          loop
-          class="absolute top-0 left-0 w-full h-full object-cover"
-          src="/assets/Venues/HeroVideo.mp4"
-        ></video>
+  <body class="flex flex-col items-center">
+    <div class="flex flex-col items-center gap-10 sm:gap-16 lg:gap-20 w-full">
+      <!-- Hero  -->
+      <section class="w-full">
+        <section class="h-screen min-h-[500px] w-full hero">
+          <!-- Video -->
 
-        <!-- Overlay -->
-        <div class="absolute top-0 left-0 w-full h-full bg-black/70"></div>
+          <div class="absolute w-full h-full flex flex-col items-center">
+            <!-- Header -->
+            <div class="flex-1 flex flex-col w-full h-full relative">
+              <!-- Overlay -->
+              <div
+                class="absolute top-0 z-10 left-0 w-full h-full bg-black/70"
+              ></div>
 
-        <div class="absolute w-full h-full flex flex-col items-center">
-          <!-- Header -->
-          <header
-            class="w-full flex items-center justify-between py-3 px-20 max-md:px-10 max-sm:px-4"
-          >
-            <!-- Logo -->
-            <img
-              class="w-[83px] max-sm:w-[42px]"
-              src="/assets/della-wedding-new-logo-black.png"
-              alt="Logo"
-            />
-
-            <!-- Desktop Buttons -->
-            <div class="flex gap-6 max-sm:hidden">
-              <!-- Explore -->
-              <button
-                class="explore-btn flex items-center justify-center text-base max-sm:text-sm gradient-bg px-6 py-3 max-sm:px-3 max-sm:py-2 h-fit gap-3"
+              <video
+                autoplay
+                muted
+                playsinline
+                loop
+                class="absolute top-0 left-0 w-full h-full object-cover"
+                src="/assets/Venues/HeroVideo.mp4"
+              ></video>
+              <header
+                class="w-full flex relative z-50 items-center justify-between py-3 px-20 max-md:px-10 max-sm:px-4"
               >
-                <span>Explore Venues</span>
+                <!-- Logo -->
+                <img
+                  class="w-[83px] max-sm:w-[42px]"
+                  src="/assets/della-wedding-new-logo-black.png"
+                  alt="Logo"
+                />
 
-                <svg
-                  width="8"
-                  height="14"
-                  viewBox="0 0 8 14"
-                  fill="none"
-                  xmlns="http://www.w3.org/2000/svg"
-                >
-                  <path
-                    d="M1.411 13.414L0 12L5.289 6.707L0 1.414L1.415 0L6.7 5.293C7.07494 5.66806 7.28557 6.17667 7.28557 6.707C7.28557 7.23733 7.07494 7.74594 6.7 8.121L1.411 13.414Z"
-                    fill="black"
-                  />
-                </svg>
-              </button>
-
-              <!-- Plan Wedding -->
-              <button
-                class="plan-wedding-btn flex items-center justify-center text-base max-sm:text-sm bg-black px-6 py-3 max-sm:px-3 max-sm:py-2 h-fit gap-3"
-              >
-                <span class="gradient-text">Plan My Wedding</span>
-
-                <svg
-                  width="8"
-                  height="14"
-                  viewBox="0 0 8 14"
-                  fill="none"
-                  xmlns="http://www.w3.org/2000/svg"
-                >
-                  <path
-                    d="M1.411 13.414L0 12L5.289 6.707L0 1.414L1.415 0L6.7 5.293C7.07494 5.66806 7.28557 6.17667 7.28557 6.707C7.28557 7.23733 7.07494 7.74594 6.7 8.121L1.411 13.414Z"
-                    fill="url(#paint0_linear_1069_448)"
-                  />
-
-                  <defs>
-                    <linearGradient
-                      id="paint0_linear_1069_448"
-                      x1="0"
-                      y1="6.707"
-                      x2="7.28557"
-                      y2="6.707"
-                      gradientUnits="userSpaceOnUse"
-                    >
-                      <stop stop-color="#D4AD68" />
-                      <stop offset="1" stop-color="#AA7215" />
-                    </linearGradient>
-                  </defs>
-                </svg>
-              </button>
-            </div>
-
-            <!-- Mobile Hamburger -->
-            <div class="p-px gradient-bg sm:hidden">
-              <div class="bg-black p-2 relative">
-                <!-- Hamburger Icon -->
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  class="w-6 h-6 text-[#d4ad68]"
-                  fill="none"
-                  viewBox="0 0 24 24"
-                  stroke="currentColor"
-                >
-                  <path
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    stroke-width="2"
-                    d="M4 6h16M4 12h16M4 18h16"
-                  />
-                </svg>
-
-                <!-- Menu -->
-                <div
-                  class="p-px gradient-bg absolute z-10 top-[115%] right-0 hidden"
-                >
-                  <div class="bg-black text-[#d4ad68] p-4 flex flex-col gap-2">
+                <!-- Desktop Buttons -->
+                <div class="flex gap-6 max-sm:hidden">
+                  <!-- Explore -->
+                  <a href="#venues">
                     <button
-                      class="explore-btn gradient-text text-nowrap hover:underline flex gap-3 items-center justify-between"
+                      class="explore-btn flex items-center justify-center text-base max-sm:text-sm gradient-bg px-6 py-3 max-sm:px-3 max-sm:py-2 h-fit gap-3"
                     >
-                      Explore Venues →
-                    </button>
+                      Explore Venues
 
-                    <button
-                      class="plan-wedding-btn gradient-text text-nowrap hover:underline flex gap-3 items-center justify-between"
-                    >
-                      Plan My Wedding →
+                      <svg
+                        width="8"
+                        height="14"
+                        viewBox="0 0 8 14"
+                        fill="none"
+                        xmlns="http://www.w3.org/2000/svg"
+                      >
+                        <path
+                          d="M1.411 13.414L0 12L5.289 6.707L0 1.414L1.415 0L6.7 5.293C7.07494 5.66806 7.28557 6.17667 7.28557 6.707C7.28557 7.23733 7.07494 7.74594 6.7 8.121L1.411 13.414Z"
+                          fill="black"
+                        />
+                      </svg>
                     </button>
+                  </a>
+
+                  <!-- Plan Wedding -->
+                  <button
+                    class="plan-wedding-btn flex items-center justify-center text-base max-sm:text-sm bg-black px-6 py-3 max-sm:px-3 max-sm:py-2 h-fit gap-3"
+                  >
+                    <span class="gradient-text">Plan My Wedding</span>
+
+                    <svg
+                      width="8"
+                      height="14"
+                      viewBox="0 0 8 14"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M1.411 13.414L0 12L5.289 6.707L0 1.414L1.415 0L6.7 5.293C7.07494 5.66806 7.28557 6.17667 7.28557 6.707C7.28557 7.23733 7.07494 7.74594 6.7 8.121L1.411 13.414Z"
+                        fill="url(#paint0_linear_1069_448)"
+                      />
+
+                      <defs>
+                        <linearGradient
+                          id="paint0_linear_1069_448"
+                          x1="0"
+                          y1="6.707"
+                          x2="7.28557"
+                          y2="6.707"
+                          gradientUnits="userSpaceOnUse"
+                        >
+                          <stop stop-color="#D4AD68" />
+                          <stop offset="1" stop-color="#AA7215" />
+                        </linearGradient>
+                      </defs>
+                    </svg>
+                  </button>
+                </div>
+
+                <!-- Mobile Hamburger -->
+                <div class="p-px gradient-bg sm:hidden">
+                  <div class="bg-black p-2 relative">
+                    <!-- Hamburger Icon -->
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="w-6 h-6 text-[#d4ad68]"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M4 6h16M4 12h16M4 18h16"
+                      />
+                    </svg>
+
+                    <!-- Menu -->
+                    <div
+                      class="p-px gradient-bg absolute z-10 top-[115%] right-0 hidden"
+                    >
+                      <div
+                        class="bg-black text-[#d4ad68] p-4 flex flex-col gap-2"
+                      >
+                        <button
+                          class="explore-btn gradient-text text-nowrap hover:underline flex gap-3 items-center justify-between"
+                        >
+                          Explore Venues →
+                        </button>
+
+                        <button
+                          class="plan-wedding-btn gradient-text text-nowrap hover:underline flex gap-3 items-center justify-between"
+                        >
+                          Plan My Wedding →
+                        </button>
+                      </div>
+                    </div>
                   </div>
+                </div>
+              </header>
+
+              <!-- Line -->
+              <div
+                class="line relative z-50 bg-white h-[2px] w-full opacity-50"
+              ></div>
+
+              <!-- Middle Content -->
+              <div
+                class="flex-1 relative z-50 max-sm:w-full static z-20 flex flex-col items-center justify-center px-20 max-sm:px-4 max-md:px-10 max-lg:px-10"
+              >
+                <div class="flex flex-col items-center gap-3">
+                  <h3
+                    class="gradient-text text-center text-sm uppercase tracking-[0.32em]"
+                  >
+                    Della Weddings & Celebrations
+                  </h3>
+
+                  <h1
+                    class="font-normal font-noto text-[64px] leading-[74px] max-sm:text-[30px] max-sm:leading-relaxed max-md:text-4xl max-lg:text-4xl max-xl:text-5xl text-white text-center"
+                  >
+                    Where Every Wedding Ascends
+                  </h1>
+
+                  <h1
+                    class="font-pinyon gradient-text text-[64px] leading-[74px] max-sm:text-3xl max-md:text-4xl max-lg:text-4xl max-xl:text-5xl text-center"
+                  >
+                    Into Grandeur.
+                  </h1>
+
+                  <p
+                    class="text-xl font-jost max-sm:text-base text-white opacity-80 text-center max-sm:px-6"
+                  >
+                    Designed for a love that refuses to be forgotten.
+                  </p>
                 </div>
               </div>
             </div>
-          </header>
-
-          <!-- Line -->
-          <div class="line bg-white h-[2px] w-full opacity-50"></div>
-
-          <!-- Middle Content -->
-          <div
-            class="h-full max-sm:w-full flex flex-col items-center justify-center px-20 max-sm:px-4 max-md:px-10 max-lg:px-10"
-          >
-            <div class="flex flex-col items-center gap-3">
-              <h3
-                class="gradient-text text-center text-sm uppercase tracking-[0.32em]"
+            <!-- Bottom Line -->
+            <div
+              class="flex max-md:flex-wrap justify-evenly bg-black w-full py-10 max-sm:py-4 max-sm:px-2 drop-shadow-sm border border-x-0 border-b-0 border-t-[#D4AD68]"
+            >
+              <div
+                class="gradient-text max-md:w-1/2 text-center max-md:py-4 max-sm:py-2 max-sm:text-[10px] max-xl:text-xs uppercase tracking-[0.32em]"
               >
-                Della Weddings & Celebrations
-              </h3>
+                Destination Weddings
+              </div>
 
-              <h1
-                class="font-normal font-noto text-[64px] leading-[74px] max-sm:text-[30px] max-sm:leading-relaxed max-md:text-4xl max-lg:text-4xl max-xl:text-5xl text-white text-center"
-              >
-                Where Every Wedding Ascends
-              </h1>
+              <div class="max-md:hidden h-6 w-px gradient-bg"></div>
 
-              <h1
-                class="font-pinyon gradient-text text-[64px] leading-[74px] max-sm:text-3xl max-md:text-4xl max-lg:text-4xl max-xl:text-5xl text-center"
+              <div
+                class="gradient-text max-md:w-1/2 text-center max-md:py-4 max-sm:py-2 max-sm:text-[10px] max-xl:text-xs uppercase tracking-[0.32em]"
               >
-                Into Grandeur.
-              </h1>
+                Venues & Décor
+              </div>
 
-              <p
-                class="text-xl font-jost max-sm:text-base text-white opacity-80 text-center max-sm:px-6"
+              <div class="max-md:hidden h-6 w-px gradient-bg"></div>
+
+              <div
+                class="gradient-text max-md:w-1/2 text-center max-md:py-4 max-sm:py-2 max-sm:text-[10px] max-xl:text-xs uppercase tracking-[0.32em]"
               >
-                Designed for a love that refuses to be forgotten.
-              </p>
+                Dining & Cuisine
+              </div>
+              <div class="max-md:hidden h-6 w-px gradient-bg"></div>
+              <div
+                class="gradient-text max-md:w-1/2 text-center max-md:py-4 max-sm:py-2 max-sm:text-[10px] max-xl:text-xs uppercase tracking-[0.32em]"
+              >
+                Bespoke Stays
+              </div>
             </div>
-          </div>
 
-          <!-- Connect -->
-          <div
-            class="flex flex-col gap-3 max-sm:gap-2 absolute bottom-10 right-10 max-sm:bottom-4 max-sm:right-4 max-md:bottom-6 max-md:right-6"
-          >
-            <!-- Social Options -->
-            <div class="flex flex-col gap-3 max-sm:gap-2">
-              <!-- Mail -->
-              <a
-                href="mailto:info@dellaweddings.com"
-                target="_blank"
-                class="max-sm:w-8 max-md:w-10 w-12 max-sm:h-8 max-md:h-10 h-12 rounded-full gradient-bg shadow-lg flex items-center justify-center hover:scale-110 transition-all duration-300"
-              >
-                <!-- LuFileText SVG -->
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
+            <!-- Connect -->
+            <div
+              class="connectBtn static z-50 flex flex-col gap-3 max-sm:gap-2 absolute bottom-[150px] right-10 max-sm:bottom-[140px] max-sm:right-4 max-md:bottom-6 max-md:right-6"
+            >
+              <!-- Social Options -->
+              <div id="connectOptions" class="flex flex-col gap-3 max-sm:gap-2">
+                <!-- Mail -->
+                <div
+                  class="p-2 plan-wedding-btn rounded-full gradient-bg shadow-lg flex items-center justify-center hover:scale-110 transition-all duration-300"
                 >
-                  <path
-                    d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
-                  ></path>
+                  <!-- LuFileText SVG -->
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
+                    ></path>
 
-                  <polyline points="14 2 14 8 20 8"></polyline>
+                    <polyline points="14 2 14 8 20 8"></polyline>
 
-                  <line x1="16" y1="13" x2="8" y2="13"></line>
+                    <line x1="16" y1="13" x2="8" y2="13"></line>
 
-                  <line x1="16" y1="17" x2="8" y2="17"></line>
+                    <line x1="16" y1="17" x2="8" y2="17"></line>
 
-                  <polyline points="10 9 9 9 8 9"></polyline>
-                </svg>
-              </a>
+                    <polyline points="10 9 9 9 8 9"></polyline>
+                  </svg>
+                </div>
 
-              <!-- Phone -->
-              <a
-                href="tel:+917841028093"
-                class="max-sm:w-8 max-md:w-10 w-12 max-sm:h-8 max-md:h-10 h-12 rounded-full gradient-bg shadow-lg flex items-center justify-center hover:scale-110 transition-all duration-300"
-              >
-                <!-- FiPhoneCall SVG -->
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
+                <!-- Phone -->
+                <a
+                  href="tel:+919000065511"
+                  class="p-2 rounded-full gradient-bg shadow-lg flex items-center justify-center hover:scale-110 transition-all duration-300"
                 >
-                  <path d="M15.05 5A5 5 0 0 1 19 8.95"></path>
+                  <!-- FiPhoneCall SVG -->
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M15.05 5A5 5 0 0 1 19 8.95"></path>
 
-                  <path d="M15.05 1A9 9 0 0 1 23 8.94"></path>
+                    <path d="M15.05 1A9 9 0 0 1 23 8.94"></path>
 
-                  <path
-                    d="M22 16.92v3a2 2 0 0 1-2.18 2
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2
        19.79 19.79 0 0 1-8.63-3.07
        19.5 19.5 0 0 1-6-6
        19.79 19.79 0 0 1-3.07-8.67
@@ -273,26 +314,26 @@
        a2 2 0 0 1 2.11-.45
        12.84 12.84 0 0 0 2.81.7
        A2 2 0 0 1 22 16.92z"
-                  ></path>
-                </svg>
-              </a>
+                    ></path>
+                  </svg>
+                </a>
 
-              <!-- WhatsApp -->
-              <a
-                href="https://wa.me/917841028093"
-                target="_blank"
-                class="max-sm:w-8 max-md:w-10 w-12 max-sm:h-8 max-md:h-10 h-12 rounded-full gradient-bg shadow-lg flex items-center justify-center hover:scale-110 transition-all duration-300"
-              >
-                <!-- Clean Classic WhatsApp SVG -->
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  width="24"
-                  height="24"
-                  viewBox="0 0 24 24"
-                  fill="currentColor"
+                <!-- WhatsApp -->
+                <a
+                  href="https://wa.me/919000065511"
+                  target="_blank"
+                  class="p-2 rounded-full gradient-bg shadow-lg flex items-center justify-center hover:scale-110 transition-all duration-300"
                 >
-                  <path
-                    d="M20.52 3.48A11.8 11.8 0 0 0 12.04 0C5.42 0 .04 5.38.04 12
+                  <!-- Clean Classic WhatsApp SVG -->
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                  >
+                    <path
+                      d="M20.52 3.48A11.8 11.8 0 0 0 12.04 0C5.42 0 .04 5.38.04 12
        c0 2.12.55 4.18 1.6 6L0 24l6.18-1.62A11.96 11.96 0 0 0 12.04 24
        c6.62 0 12-5.38 12-12 0-3.2-1.25-6.2-3.52-8.52zM12.04 21.85
        c-1.8 0-3.55-.48-5.1-1.4l-.37-.22-3.67.96.98-3.58-.24-.37
@@ -308,766 +349,714 @@
        c.15.2 2.1 3.2 5.1 4.48.7.3 1.25.48 1.67.6
        .7.22 1.35.2 1.87.12.57-.08 1.77-.72 2.02-1.42
        .25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"
-                  />
-                </svg>
-              </a>
+                    />
+                  </svg>
+                </a>
+              </div>
+
+              <!-- Main Button -->
+              <button class="size-10 bg-black rounded-full cursor-pointer">
+                <img
+                  id="connectBtn"
+                  src="/assets/connect.png"
+                  class="w-full h-full object-cover hover:scale-105 transition-all duration-300"
+                  alt="Connect"
+                />
+              </button>
             </div>
-
-            <!-- Main Button -->
-            <button
-              class="max-sm:w-8 max-md:w-10 w-12 max-sm:h-8 max-md:h-10 h-12 cursor-pointer"
-            >
-              <img
-                src="/assets/connect.png"
-                class="w-full h-full object-cover hover:scale-105 transition-all duration-300"
-                alt="Connect"
-              />
-            </button>
           </div>
-        </div>
 
-        <!-- ========================= -->
-        <!-- PLAN WEDDING FORM MODAL -->
-        <!-- ========================= -->
+          <!-- ========================= -->
+          <!-- PLAN WEDDING FORM MODAL -->
+          <!-- ========================= -->
 
-        <div
-          class="form-modal hidden fixed inset-0 bg-black/20 flex items-center justify-center z-50"
-        >
           <div
-            class="form-content bg-white w-[90%] sm:w-[70%] md:w-[50%] lg:w-[40%] max-h-[90vh] overflow-y-auto p-4 flex flex-col items-center gap-4"
+            class="form-modal hidden fixed inset-0 bg-black/20 flex items-center justify-center z-50"
           >
-            <!-- Close -->
-            <button
-              class="close-form bg-black cursor-pointer rounded-full text-white w-8 h-8 flex items-center justify-center"
+            <div
+              class="form-content bg-white w-[90%] sm:w-[70%] md:w-[50%] lg:w-[40%] max-h-[90vh] overflow-y-auto p-4 flex flex-col items-center gap-4"
             >
-              ✕
-            </button>
-
-            <!-- Heading -->
-            <h1 class="font-semibold font-heading text-3xl text-center">
-              Get Your Wedding Quote
-            </h1>
-
-            <!-- Form -->
-            <form
-              id="planWeddingForm"
-              class="w-full flex flex-col items-start gap-5"
-            >
-              <section
-                class="grid grid-cols-2 max-sm:grid-cols-1 gap-3 sm:gap-5 w-full"
+              <!-- Close -->
+              <button
+                class="close-form bg-black cursor-pointer rounded-full text-white w-8 h-8 flex items-center justify-center"
               >
-                <!-- Left -->
-                <div class="space-y-3">
-                  <div class="flex flex-col gap-2">
-                    <label for="name" class="font-medium text-sm">
-                      Full Name
-                    </label>
+                ✕
+              </button>
 
-                    <input
-                      type="text"
-                      id="name"
-                      maxlength="50"
-                      placeholder="Enter your full name"
-                      class="bg-pink-50 p-5 text-sm h-10 w-full outline-none"
-                    />
-                    <p id="nameError" class="text-red-500 text-xs"></p>
-                  </div>
+              <!-- Heading -->
+              <h1 class="font-semibold font-heading text-3xl text-center">
+                Get Your Wedding Quote
+              </h1>
 
-                  <div class="flex flex-col gap-2">
-                    <label for="email" class="font-medium text-sm">
-                      E-mail
-                    </label>
-
-                    <input
-                      type="email"
-                      id="email"
-                      maxlength="50"
-                      placeholder="Enter your email address"
-                      class="bg-pink-50 p-5 text-sm h-10 w-full outline-none"
-                    />
-                    <p id="emailError" class="text-red-500 text-xs"></p>
-                  </div>
-
-                  <div class="flex flex-col gap-2">
-                    <label for="budget" class="font-medium text-sm">
-                      Budget
-                    </label>
-
-                    <select
-                      id="budget"
-                      class="bg-pink-50 px-5 text-sm h-10 w-full outline-none"
-                    >
-                      <option value="" selected disabled>
-                        Select your budget
-                      </option>
-
-                      <option value="1-3L">₹1L – ₹3L</option>
-                      <option value="3-5L">₹3L – ₹5L</option>
-                      <option value="5-10L">₹5L – ₹10L</option>
-                      <option value="10-20L">₹10L – ₹20L</option>
-                      <option value="20L+">₹20L+</option>
-                    </select>
-                    <p id="budgetError" class="text-red-500 text-xs"></p>
-                  </div>
-                </div>
-
-                <!-- Right -->
-                <div class="space-y-3">
-                  <div class="flex flex-col gap-2">
-                    <label for="phone" class="font-medium text-sm">
-                      Phone
-                    </label>
-
-                    <input
-                      type="tel"
-                      id="phone"
-                      maxlength="10"
-                      placeholder="9876543210"
-                      class="bg-pink-50 p-5 text-sm h-10 w-full outline-none"
-                    />
-                    <p id="phoneError" class="text-red-500 text-xs"></p>
-                  </div>
-
-                  <div class="flex flex-col gap-2">
-                    <label for="weddingDate" class="font-medium text-sm">
-                      Wedding Date
-                    </label>
-
-                    <input
-                      type="date"
-                      id="weddingDate"
-                      class="bg-pink-50 p-5 text-sm h-10 w-full outline-none"
-                    />
-                    <p id="weddingDateError" class="text-red-500 text-xs"></p>
-                  </div>
-
-                  <div class="flex flex-col gap-2">
-                    <label for="guests" class="font-medium text-sm">
-                      No. of Guests
-                    </label>
-
-                    <select
-                      id="guests"
-                      class="bg-pink-50 px-5 text-sm h-10 w-full outline-none"
-                    >
-                      <option value="" selected disabled>
-                        Select number of guests
-                      </option>
-
-                      <option value="50">Below 50</option>
-                      <option value="100">50 – 100</option>
-                      <option value="200">100 – 200</option>
-                      <option value="300">200 – 300</option>
-                      <option value="500">300+</option>
-                    </select>
-                    <p id="guestsError" class="text-red-500 text-xs"></p>
-                  </div>
-                </div>
-              </section>
-
-              <!-- Message -->
-              <div class="flex flex-col gap-2 w-full">
-                <label for="message" class="font-medium text-sm">
-                  Message
-                </label>
-
-                <textarea
-                  id="message"
-                  rows="4"
-                  maxlength="200"
-                  placeholder="Tell us about your wedding vision..."
-                  class="bg-pink-50 p-5 text-sm w-full outline-none resize-none"
-                ></textarea>
-                <p id="messageError" class="text-red-500 text-xs"></p>
-              </div>
-
-              <!-- Submit -->
-              <div class="flex justify-center w-full">
-                <button
-                  type="submit"
-                  class="bg-black px-4 py-2 flex items-center justify-center gap-2"
+              <!-- Form -->
+              <form
+                id="planWeddingForm"
+                class="w-full flex flex-col items-start gap-5"
+              >
+                <section
+                  class="grid grid-cols-2 max-sm:grid-cols-1 gap-3 sm:gap-5 w-full"
                 >
-                  <span class="gradient-text"> Get My Wedding Quote </span>
-                </button>
-              </div>
-            </form>
+                  <!-- Left -->
+                  <div class="space-y-3">
+                    <div class="flex flex-col gap-2">
+                      <label for="name" class="font-medium text-sm">
+                        Full Name
+                      </label>
+
+                      <input
+                        type="text"
+                        id="name"
+                        maxlength="50"
+                        placeholder="Enter your full name"
+                        class="bg-pink-50 p-5 text-sm h-10 w-full outline-none"
+                      />
+                      <p id="nameError" class="text-red-500 text-xs"></p>
+                    </div>
+
+                    <div class="flex flex-col gap-2">
+                      <label for="email" class="font-medium text-sm">
+                        E-mail
+                      </label>
+
+                      <input
+                        type="email"
+                        id="email"
+                        maxlength="50"
+                        placeholder="Enter your email address"
+                        class="bg-pink-50 p-5 text-sm h-10 w-full outline-none"
+                      />
+                      <p id="emailError" class="text-red-500 text-xs"></p>
+                    </div>
+
+                    <div class="flex flex-col gap-2">
+                      <label for="budget" class="font-medium text-sm">
+                        Budget
+                      </label>
+
+                      <select
+                        id="budget"
+                        class="bg-pink-50 px-5 text-sm h-10 w-full outline-none"
+                      >
+                        <option value="" selected disabled>
+                          Select your budget
+                        </option>
+
+                        <option value="1-3L">₹1L – ₹3L</option>
+                        <option value="3-5L">₹3L – ₹5L</option>
+                        <option value="5-10L">₹5L – ₹10L</option>
+                        <option value="10-20L">₹10L – ₹20L</option>
+                        <option value="20L+">₹20L+</option>
+                      </select>
+                      <p id="budgetError" class="text-red-500 text-xs"></p>
+                    </div>
+                  </div>
+
+                  <!-- Right -->
+                  <div class="space-y-3">
+                    <div class="flex flex-col gap-2">
+                      <label for="phone" class="font-medium text-sm">
+                        Phone
+                      </label>
+
+                      <input
+                        type="tel"
+                        id="phone"
+                        maxlength="10"
+                        placeholder="9876543210"
+                        class="bg-pink-50 p-5 text-sm h-10 w-full outline-none"
+                      />
+                      <p id="phoneError" class="text-red-500 text-xs"></p>
+                    </div>
+
+                    <div class="flex flex-col gap-2">
+                      <label for="weddingDate" class="font-medium text-sm">
+                        Wedding Date
+                      </label>
+
+                      <input
+                        type="date"
+                        id="weddingDate"
+                        class="bg-pink-50 p-5 text-sm h-10 w-full outline-none"
+                      />
+                      <p id="weddingDateError" class="text-red-500 text-xs"></p>
+                    </div>
+
+                    <div class="flex flex-col gap-2">
+                      <label for="guests" class="font-medium text-sm">
+                        No. of Guests
+                      </label>
+
+                      <select
+                        id="guests"
+                        class="bg-pink-50 px-5 text-sm h-10 w-full outline-none"
+                      >
+                        <option value="" selected disabled>
+                          Select number of guests
+                        </option>
+
+                        <option value="50">Below 50</option>
+                        <option value="100">50 – 100</option>
+                        <option value="200">100 – 200</option>
+                        <option value="300">200 – 300</option>
+                        <option value="500">300+</option>
+                      </select>
+                      <p id="guestsError" class="text-red-500 text-xs"></p>
+                    </div>
+                  </div>
+                </section>
+
+                <!-- Message -->
+                <div class="flex flex-col gap-2 w-full">
+                  <label for="message" class="font-medium text-sm">
+                    Message
+                  </label>
+
+                  <textarea
+                    id="message"
+                    rows="4"
+                    maxlength="200"
+                    placeholder="Tell us about your wedding vision..."
+                    class="bg-pink-50 p-5 text-sm w-full outline-none resize-none"
+                  ></textarea>
+                  <p id="messageError" class="text-red-500 text-xs"></p>
+                </div>
+
+                <!-- Submit -->
+                <div class="flex justify-center w-full">
+                  <button
+                    type="submit"
+                    class="bg-black px-4 py-2 flex items-center justify-center gap-2"
+                  >
+                    <span class="gradient-text"> Get My Wedding Quote </span>
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <!-- Who We Are  -->
+      <section
+        id="whoweare"
+        class="w-full flex flex-col items-center justify-center px-4"
+      >
+        <!-- Text -->
+        <div class="text-center space-y-4 md:space-y-5 w-full">
+          <h2
+            class="font-normal font-jost font-subheading text-xs sm:text-sm uppercase gradient-text p-2 md:p-0 tracking-widest"
+          >
+            With Opulence That outlasts occasions
+          </h2>
+          <h2
+            class="font-normal font-heading text-2xl sm:text-3xl md:text-4xl lg:text-5xl leading-snug"
+          >
+            Your
+            <span
+              class="gradient-text font-pinyon text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-pinyon"
+            >
+              Love </span
+            >Deserves the
+            <span
+              class="gradient-text font-pinyon text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-pinyon"
+            >
+              Grandest Stage.
+            </span>
+          </h2>
+          <h2
+            class="font-light text-sm sm:text-base md:text-lg text-black/70 font-subheading mx-auto leading-relaxed"
+          >
+            At Della Resorts, every wedding is personal, every detail
+            intentional, crafted so you experience the day exactly as you always
+            imagined it.
+          </h2>
+        </div>
+        <!-- SCROLL IMAGES  -->
+        <div class="overflow-hidden mt-6 w-full max-w-360">
+          <div class="scroll-container flex gap-4 sm:gap-6">
+            <img
+              src="./assets/Testimonials/Rectangle21.png"
+              class="w-40 sm:w-48 md:w-60 shrink-0"
+            />
+            <img
+              src="./assets/Testimonials/Rectangle22.png"
+              class="w-40 sm:w-48 md:w-60 shrink-0"
+            />
+            <img
+              src="./assets/Testimonials/Rectangle23.png"
+              class="w-40 sm:w-48 md:w-60 shrink-0"
+            />
+            <img
+              src="./assets/Testimonials/Rectangle24.png"
+              class="w-40 sm:w-48 md:w-60 shrink-0"
+            />
+            <img
+              src="./assets/Testimonials/Rectangle25.png"
+              class="w-40 sm:w-48 md:w-60 shrink-0"
+            />
+
+            <!-- duplicate -->
+            <img
+              src="./assets/Testimonials/Rectangle21.png"
+              class="w-40 sm:w-48 md:w-60 shrink-0"
+            />
+            <img
+              src="./assets/Testimonials/Rectangle22.png"
+              class="w-40 sm:w-48 md:w-60 shrink-0"
+            />
+            <img
+              src="./assets/Testimonials/Rectangle23.png"
+              class="w-40 sm:w-48 md:w-60 shrink-0"
+            />
+            <img
+              src="./assets/Testimonials/Rectangle24.png"
+              class="w-40 sm:w-48 md:w-60 shrink-0"
+            />
+            <img
+              src="./assets/Testimonials/Rectangle25.png"
+              class="w-40 sm:w-48 md:w-60 shrink-0"
+            />
           </div>
         </div>
       </section>
 
-      <!-- Bottom Line -->
-      <div
-        class="flex max-md:flex-wrap justify-evenly bg-black w-full py-10 drop-shadow-sm border border-x-0 border-b-0 border-t-[#D4AD68]"
-      >
+      <!-- Venues  -->
+      <section class="px-4 sm:px-6 md:px-10 lg:px-16 xl:px-[135px]" id="venues">
+        <!-- Top Section -->
+        <div class="flex justify-between items-start mb-6">
+          <div>
+            <p class="text-xs tracking-[4px] text-[#C9A14A] mb-2">
+              SPACES THAT SPEAK FOR THEMSELVES
+            </p>
+
+            <h2 class="text-black font-noto text-3xl md:text-5xl">
+              <span class="font-pinyon gradient-text"> Every Venue, </span>
+              A Stage for Your Story
+            </h2>
+          </div>
+        </div>
+
+        <!-- Description + Tabs -->
         <div
-          class="gradient-text max-md:w-1/2 text-center max-md:py-4 max-sm:py-2 max-xl:text-xs uppercase tracking-[0.32em]"
+          class="flex flex-col lg:flex-row lg:justify-between lg:items-center gap-6 lg:gap-8 mb-6 lg:mb-8"
         >
-          Destination Weddings
-        </div>
-
-        <div class="max-md:hidden h-6 w-px gradient-bg"></div>
-
-        <div
-          class="gradient-text max-md:w-1/2 text-center max-md:py-4 max-sm:py-2 max-xl:text-xs uppercase tracking-[0.32em]"
-        >
-          Venues & Décor
-        </div>
-
-        <div class="max-md:hidden h-6 w-px gradient-bg"></div>
-
-        <div
-          class="gradient-text max-md:w-1/2 text-center max-md:py-4 max-sm:py-2 max-xl:text-xs uppercase tracking-[0.32em]"
-        >
-          Dining & Cuisine
-        </div>
-        <div class="max-md:hidden h-6 w-px gradient-bg"></div>
-        <div
-          class="gradient-text max-md:w-1/2 text-center max-md:py-4 max-sm:py-2 max-xl:text-xs uppercase tracking-[0.32em]"
-        >
-          Bespoke Stays
-        </div>
-      </div>
-    </section>
-
-    <!-- Who We Are  -->
-    <section
-      id="whoweare"
-      class="w-full flex flex-col items-center justify-center px-4"
-    >
-      <!-- Text -->
-      <div class="text-center space-y-4 md:space-y-5 w-full">
-        <h2
-          class="font-normal font-jost font-subheading text-xs sm:text-sm uppercase gradient-text p-2 md:p-0 tracking-widest"
-        >
-          With Opulence That outlasts occasions
-        </h2>
-        <h2
-          class="font-normal font-heading text-2xl sm:text-3xl md:text-4xl lg:text-5xl leading-snug"
-        >
-          Your
-          <span
-            class="gradient-text font-pinyon text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-pinyon"
-          >
-            Love </span
-          >Deserves the
-          <span
-            class="gradient-text font-pinyon text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-pinyon"
-          >
-            Grandest Stage.
-          </span>
-        </h2>
-        <h2
-          class="font-light text-sm sm:text-base md:text-lg text-black/70 font-subheading mx-auto leading-relaxed"
-        >
-          At Della Resorts, every wedding is personal, every detail
-          intentional,crafted so you experience the day exactly as you always
-          imagined it.
-        </h2>
-      </div>
-      <!-- SCROLL IMAGES  -->
-      <div class="overflow-hidden mt-6 w-full max-w-360">
-        <div class="scroll-container flex gap-4 sm:gap-6">
-          <img
-            src="./assets/Testimonials/Rectangle21.png"
-            class="w-40 sm:w-48 md:w-60 shrink-0"
-          />
-          <img
-            src="./assets/Testimonials/Rectangle22.png"
-            class="w-40 sm:w-48 md:w-60 shrink-0"
-          />
-          <img
-            src="./assets/Testimonials/Rectangle23.png"
-            class="w-40 sm:w-48 md:w-60 shrink-0"
-          />
-          <img
-            src="./assets/Testimonials/Rectangle24.png"
-            class="w-40 sm:w-48 md:w-60 shrink-0"
-          />
-          <img
-            src="./assets/Testimonials/Rectangle25.png"
-            class="w-40 sm:w-48 md:w-60 shrink-0"
-          />
-
-          <!-- duplicate -->
-          <img
-            src="./assets/Testimonials/Rectangle21.png"
-            class="w-40 sm:w-48 md:w-60 shrink-0"
-          />
-          <img
-            src="./assets/Testimonials/Rectangle22.png"
-            class="w-40 sm:w-48 md:w-60 shrink-0"
-          />
-          <img
-            src="./assets/Testimonials/Rectangle23.png"
-            class="w-40 sm:w-48 md:w-60 shrink-0"
-          />
-          <img
-            src="./assets/Testimonials/Rectangle24.png"
-            class="w-40 sm:w-48 md:w-60 shrink-0"
-          />
-          <img
-            src="./assets/Testimonials/Rectangle25.png"
-            class="w-40 sm:w-48 md:w-60 shrink-0"
-          />
-        </div>
-      </div>
-    </section>
-
-    <!-- Venues  -->
-    <section class="px-4 sm:px-6 md:px-10 lg:px-16 xl:px-[135px]" id="venues">
-      <!-- Top Section -->
-      <div class="flex justify-between items-start mb-6">
-        <div>
-          <p class="text-xs tracking-[4px] text-[#C9A14A] mb-2">
-            SPACES THAT SPEAK FOR THEMSELVES
+          <p class="text-gray-500 font-jost">
+            Nestled across 50 acres of lush landscape, our venues range from
+            grand celebration lawns to dramatic cave settings. Each one designed
+            to fit your vision.
           </p>
 
-          <h2 class="text-black font-noto text-3xl md:text-5xl">
-            <span class="font-pinyon gradient-text"> Every Venue, </span>
-            A Stage for Your Story
-          </h2>
-        </div>
-      </div>
-
-      <!-- Description + Tabs -->
-      <div
-        class="flex flex-col lg:flex-row lg:justify-between lg:items-center gap-6 lg:gap-8 mb-6 lg:mb-8"
-      >
-        <p class="text-gray-500 font-jost">
-          Nestled across 50 acres of lush landscape, our venues range from grand
-          celebration lawns to dramatic cave settings. Each one designed to fit
-          your vision.
-        </p>
-
-        <!-- Tabs -->
-        <div class="flex gap-3 mt-2">
-          <button
-            id="indoorBtn"
-            class="px-8 py-3 text-sm font-jost border transition cursor-pointer gradient-bg text-white"
-          >
-            Indoor
-          </button>
-
-          <button
-            id="outdoorBtn"
-            class="px-8 py-3 text-sm border font-jost transition cursor-pointer border-gradient-bg gradient-text"
-          >
-            Outdoor
-          </button>
-        </div>
-      </div>
-
-      <!-- Slider -->
-      <div class="relative overflow-hidden">
-        <!-- Image -->
-        <img
-          id="venueImage"
-          src="./assets/Venues/ballroom.jpg"
-          alt="Ballroom"
-          class="w-full h-[500px] object-cover"
-        />
-
-        <!-- Gradient Overlay -->
-        <div class="absolute z-10 inset-0 dark-bg"></div>
-
-        <!-- Center Content -->
-        <div
-          class="absolute z-20 bottom-16 left-1/2 -translate-x-1/2 text-center text-white"
-        >
-          <p
-            id="venueType"
-            class="text-sm gradient-text font-normal tracking-[32%] uppercase opacity-80"
-          >
-            indoor
-          </p>
-
-          <h3 id="venueTitle" class="text-xl font-noto font-medium my-2.5">
-            Ballroom
-          </h3>
-
-          <a
-            id="venueLink"
-            class="bg-black py-3 px-6 flex justify-center gap-2 cursor-pointer"
-          >
-            <span
-              class="text-sm flex items-center gap-4 gradient-text cursor-pointer"
+          <!-- Tabs -->
+          <div class="flex gap-3 mt-2">
+            <button
+              id="indoorBtn"
+              class="px-8 py-3 text-sm font-jost border transition cursor-pointer gradient-bg text-black"
             >
-              View Details <span>›</span>
-            </span>
-          </a>
+              Indoor
+            </button>
+
+            <button
+              id="outdoorBtn"
+              class="px-8 py-3 text-sm border font-jost transition cursor-pointer border-[#C9A14A] gradient-text"
+            >
+              Outdoor
+            </button>
+          </div>
         </div>
 
-        <!-- Left Arrow -->
-        <button
-          id="prevBtn"
-          class="absolute z-20 cursor-pointer text-2xl left-6 bottom-1/4 -translate-y-1/2 w-10 h-10 gradient-bg rounded-full flex items-center justify-center text-black"
-        >
-          ‹
-        </button>
+        <!-- Slider -->
+        <div class="relative overflow-hidden">
+          <!-- Image -->
+          <img
+            id="venueImage"
+            src="./assets/Venues/ballroom.jpg"
+            alt="Ballroom"
+            class="w-full h-[500px] object-cover"
+          />
 
-        <!-- Right Arrow -->
-        <button
-          id="nextBtn"
-          class="absolute z-20 cursor-pointer text-2xl gradient-bg right-6 bottom-1/4 -translate-y-1/2 w-10 h-10 rounded-full flex items-center justify-center text-black"
-        >
-          ›
-        </button>
+          <!-- Gradient Overlay -->
+          <div class="absolute z-10 inset-0 dark-bg"></div>
 
-        <!-- Dots -->
+          <!-- Center Content -->
+          <div
+            class="absolute z-20 bottom-16 left-1/2 -translate-x-1/2 text-center text-white"
+          >
+            <p
+              id="venueType"
+              class="text-sm gradient-text font-normal tracking-[32%] uppercase opacity-80"
+            >
+              indoor
+            </p>
+
+            <h3 id="venueTitle" class="text-xl font-noto font-medium my-2.5">
+              Ballroom
+            </h3>
+
+            <a
+              id="venueLink"
+              class="bg-black py-3 px-6 flex justify-center gap-2 cursor-pointer"
+            >
+              <span
+                class="text-sm flex items-center gap-4 gradient-text cursor-pointer"
+              >
+                View Details <span>›</span>
+              </span>
+            </a>
+          </div>
+
+          <!-- Left Arrow -->
+          <button
+            id="prevBtn"
+            class="absolute z-20 rotate-180 cursor-pointer text-2xl left-6 bottom-1/4 -translate-y-1/2 w-10 h-10 gradient-bg rounded-full flex items-center justify-center text-black"
+          >
+            <svg
+              width="8"
+              height="14"
+              viewBox="0 0 8 14"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M1.411 13.414L0 12L5.289 6.707L0 1.414L1.415 0L6.7 5.293C7.07494 5.66806 7.28557 6.17667 7.28557 6.707C7.28557 7.23733 7.07494 7.74594 6.7 8.121L1.411 13.414Z"
+                fill="black"
+              />
+            </svg>
+          </button>
+
+          <!-- Right Arrow -->
+          <button
+            id="nextBtn"
+            class="absolute z-20 cursor-pointer text-2xl gradient-bg right-6 bottom-1/4 -translate-y-1/2 w-10 h-10 rounded-full flex items-center justify-center text-black"
+          >
+            <svg
+              width="8"
+              height="14"
+              viewBox="0 0 8 14"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M1.411 13.414L0 12L5.289 6.707L0 1.414L1.415 0L6.7 5.293C7.07494 5.66806 7.28557 6.17667 7.28557 6.707C7.28557 7.23733 7.07494 7.74594 6.7 8.121L1.411 13.414Z"
+                fill="black"
+              />
+            </svg>
+          </button>
+
+          <!-- Dots -->
+          <div
+            id="dotsContainer"
+            class="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2"
+          ></div>
+        </div>
+      </section>
+
+      <!-- Count -->
+      <section
+        class="flex count-bg flex-col md:flex-row gap-10 md:gap-0 items-center justify-around py-10 max-w-[1440px] w-full"
+      >
+        <!-- Item 1 -->
         <div
-          id="dotsContainer"
-          class="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2"
-        ></div>
-      </div>
-    </section>
+          class="flex flex-col items-center gap-3 md:gap-5 font-jost gradient-text"
+        >
+          <div
+            class="flex items-center font-normal text-5xl lg:text-6xl font-noto"
+          >
+            <span class="counter" data-target="300"> 0 </span>
 
-    <!-- Count -->
-    <section
-      class="flex count-bg flex-col md:flex-row gap-10 md:gap-0 items-center justify-around py-10 max-w-[1440px] w-full"
-    >
-      <!-- Item 1 -->
-      <div
-        class="flex flex-col items-center gap-3 md:gap-5 font-jost gradient-text"
-      >
-        <div class="flex items-center font-semibold text-6xl font-heading">
-          <span class="counter" data-target="300"> 0 </span>
+            <span>+</span>
+          </div>
 
-          <span>+</span>
+          <p class="text-lg md:text-2xl font-subheading tracking-widest">
+            LUXURY ROOMS
+          </p>
         </div>
 
-        <p class="text-2xl font-subheading tracking-widest">LUXURY ROOMS</p>
-      </div>
+        <!-- Item 2 -->
+        <div
+          class="flex flex-col items-center gap-3 md:gap-5 font-jost gradient-text"
+        >
+          <div
+            class="flex items-center font-normal text-5xl lg:text-6xl font-noto"
+          >
+            <span class="counter" data-target="100"> 0 </span>
 
-      <!-- Item 2 -->
-      <div
-        class="flex flex-col items-center gap-3 md:gap-5 font-jost gradient-text"
-      >
-        <div class="flex items-center font-semibold text-6xl font-heading">
-          <span class="counter" data-target="100"> 0 </span>
+            <span>%</span>
+          </div>
 
-          <span>%</span>
+          <p
+            class="text-lg md:text-2xl font-subheading tracking-widest font-jost gradient-text"
+          >
+            SATISFACTION
+          </p>
         </div>
 
-        <p
-          class="text-2xl font-subheading tracking-widest font-jost gradient-text"
+        <!-- Item 3 -->
+        <div
+          class="flex flex-col items-center gap-3 md:gap-5 font-jost gradient-text"
         >
-          SATISFACTION
-        </p>
-      </div>
+          <div
+            class="flex items-center font-normal text-5xl lg:text-6xl font-noto"
+          >
+            <span class="counter" data-target="20"> 0 </span>
 
-      <!-- Item 3 -->
-      <div
-        class="flex flex-col items-center gap-3 md:gap-5 font-jost gradient-text"
-      >
-        <div class="flex items-center font-semibold text-6xl font-heading">
-          <span class="counter" data-target="20"> 0 </span>
+            <span>+</span>
+          </div>
 
-          <span>+</span>
+          <p
+            class="text-lg md:text-2xl font-subheading tracking-widest font-jost gradient-text"
+          >
+            WEDDING VENUES
+          </p>
         </div>
-
-        <p
-          class="text-2xl font-subheading tracking-widest font-jost gradient-text"
-        >
-          WEDDING VENUES
-        </p>
-      </div>
-    </section>
-
-    <!-- Gallery -->
-    <section id="gallery" class="w-full max-w-[1440px]">
-      <!-- Header -->
-      <header class="max-sm:px-6 flex flex-col gap-2">
-        <h3
-          class="uppercase font-subheading gradient-text font-jost max-sm:text-xs tracking-[32%] max-sm:tracking-[16%] text-center"
-        >
-          Where Love, at Last, Comes into its Fullness
-        </h3>
-
-        <h2 class="font-noto text-center text-3xl md:text-5xl">
-          A Canvas of Occasions Crafted
-
-          <span class="font-pinyon font-pinyon gradient-text">
-            The Della Way
-          </span>
-        </h2>
-      </header>
+      </section>
 
       <!-- Gallery -->
-      <main class="p-7 flex flex-col gap-7">
-        <!-- Upper Row -->
-        <div class="upper flex gap-7 w-full overflow-x-scroll hide-scrollbar">
-          <div
-            class="bg-black w-[380px] h-[290px] transition-all duration-300 hover:w-[570px] shrink-0"
+      <section id="gallery" class="w-full max-w-[1440px] overflow-hidden">
+        <!-- Header -->
+        <header class="max-sm:px-6 flex flex-col gap-2">
+          <h3
+            class="uppercase font-subheading gradient-text font-jost max-sm:text-xs tracking-[32%] max-sm:tracking-[16%] text-center"
           >
-            <img
-              src="./assets/gallery/upper1.jpg"
-              class="w-full h-full object-cover"
-              alt="Gallery Image"
-            />
+            Where Love, at Last, Comes into its Fullness
+          </h3>
+
+          <h2 class="font-noto text-center text-3xl md:text-5xl">
+            A Canvas of Occasions Crafted
+
+            <span class="font-pinyon gradient-text"> The Della Way </span>
+          </h2>
+        </header>
+
+        <!-- Gallery -->
+        <main class="px-7 pt-7 flex flex-col gap-7 overflow-hidden">
+          <!-- Upper Row -->
+          <div class="relative overflow-hidden">
+            <div class="flex gap-7 marquee-track">
+              <!-- Original Images -->
+              <div
+                class="gallery-card small-card hover:border-4 border-[#d4ad68]"
+              >
+                <img src="./assets/gallery/upper1.jpg" alt="" />
+              </div>
+
+              <div
+                class="gallery-card small-card hover:border-4 border-[#d4ad68]"
+              >
+                <img src="./assets/gallery/upper2.png" alt="" />
+              </div>
+
+              <div
+                class="gallery-card small-card hover:border-4 border-[#d4ad68]"
+              >
+                <img src="./assets/gallery/upper3.jpg" alt="" />
+              </div>
+
+              <div
+                class="gallery-card small-card hover:border-4 border-[#d4ad68]"
+              >
+                <img src="./assets/gallery/upper4.jpg" alt="" />
+              </div>
+
+              <!-- Duplicate Images -->
+              <div
+                class="gallery-card small-card hover:border-4 border-[#d4ad68]"
+              >
+                <img src="./assets/gallery/upper1.jpg" alt="" />
+              </div>
+
+              <div
+                class="gallery-card small-card hover:border-4 border-[#d4ad68]"
+              >
+                <img src="./assets/gallery/upper2.png" alt="" />
+              </div>
+
+              <div
+                class="gallery-card small-card hover:border-4 border-[#d4ad68]"
+              >
+                <img src="./assets/gallery/upper3.jpg" alt="" />
+              </div>
+
+              <div
+                class="gallery-card small-card hover:border-4 border-[#d4ad68]"
+              >
+                <img src="./assets/gallery/upper4.jpg" alt="" />
+              </div>
+            </div>
           </div>
 
-          <div
-            class="bg-black w-[380px] h-[290px] transition-all duration-300 hover:w-[570px] shrink-0"
-          >
-            <img
-              src="./assets/gallery/upper2.png"
-              class="w-full h-full object-cover"
-              alt="Gallery Image"
-            />
+          <!-- Lower Row -->
+          <div class="relative overflow-hidden">
+            <div class="flex gap-7 marquee-track-reverse">
+              <!-- Original -->
+              <div
+                class="gallery-card large-card hover:border-4 border-[#d4ad68]"
+              >
+                <img src="./assets/gallery/lower1.jpg" alt="" />
+              </div>
+
+              <div
+                class="gallery-card large-card hover:border-4 border-[#d4ad68]"
+              >
+                <img src="./assets/gallery/lower2.jpg" alt="" />
+              </div>
+
+              <div
+                class="gallery-card large-card hover:border-4 border-[#d4ad68]"
+              >
+                <img src="./assets/gallery/lower3.jpg" alt="" />
+              </div>
+
+              <!-- Duplicate -->
+              <div
+                class="gallery-card large-card hover:border-4 border-[#d4ad68]"
+              >
+                <img src="./assets/gallery/lower1.jpg" alt="" />
+              </div>
+
+              <div
+                class="gallery-card large-card hover:border-4 border-[#d4ad68]"
+              >
+                <img src="./assets/gallery/lower2.jpg" alt="" />
+              </div>
+
+              <div
+                class="gallery-card large-card hover:border-4 border-[#d4ad68]"
+              >
+                <img src="./assets/gallery/lower3.jpg" alt="" />
+              </div>
+            </div>
           </div>
+        </main>
+      </section>
 
-          <div
-            class="bg-black w-[380px] h-[290px] transition-all duration-300 hover:w-[570px] shrink-0"
-          >
-            <img
-              src="./assets/gallery/upper3.jpg"
-              class="w-full h-full object-cover"
-              alt="Gallery Image"
-            />
-          </div>
-
-          <div
-            class="bg-black w-[380px] h-[290px] transition-all duration-300 hover:w-[570px] shrink-0"
-          >
-            <img
-              src="./assets/gallery/upper4.jpg"
-              class="w-full h-full object-cover"
-              alt="Gallery Image"
-            />
-          </div>
-
-          <div
-            class="bg-black w-[380px] h-[290px] transition-all duration-300 hover:w-[570px] shrink-0"
-          >
-            <img
-              src="./assets/gallery/upper1.jpg"
-              class="w-full h-full object-cover"
-              alt="Gallery Image"
-            />
-          </div>
-
-          <div
-            class="bg-black w-[380px] h-[290px] transition-all duration-300 hover:w-[570px] shrink-0"
-          >
-            <img
-              src="./assets/gallery/upper2.png"
-              class="w-full h-full object-cover"
-              alt="Gallery Image"
-            />
-          </div>
-
-          <div
-            class="bg-black w-[380px] h-[290px] transition-all duration-300 hover:w-[570px] shrink-0"
-          >
-            <img
-              src="./assets/gallery/upper3.jpg"
-              class="w-full h-full object-cover"
-              alt="Gallery Image"
-            />
-          </div>
-
-          <div
-            class="bg-black w-[380px] h-[290px] transition-all duration-300 hover:w-[570px] shrink-0"
-          >
-            <img
-              src="./assets/gallery/upper4.jpg"
-              class="w-full h-full object-cover"
-              alt="Gallery Image"
-            />
-          </div>
-        </div>
-
-        <!-- Lower Row -->
-        <div class="lower flex gap-7 w-full overflow-x-scroll hide-scrollbar">
-          <div class="bg-black w-[570px] h-[290px] shrink-0">
-            <img
-              src="./assets/gallery/lower1.jpg"
-              class="w-full h-full object-cover"
-              alt="Gallery Image"
-            />
-          </div>
-
-          <div class="bg-black w-[570px] h-[290px] shrink-0">
-            <img
-              src="./assets/gallery/lower2.jpg"
-              class="w-full h-full object-cover"
-              alt="Gallery Image"
-            />
-          </div>
-
-          <div class="bg-black w-[570px] h-[290px] shrink-0">
-            <img
-              src="./assets/gallery/lower3.jpg"
-              class="w-full h-full object-cover"
-              alt="Gallery Image"
-            />
-          </div>
-        </div>
-      </main>
-    </section>
-
-    <!-- Testimonials -->
-    <section
-      id="testimonials"
-      class="relative px-4 w-full flex justify-center sm:px-6 md:px-10 lg:px-16 xl:px-[135px] py-10 md:py-16 xl:py-20"
-      style="
-        background-image: url(./assets/Venues/ashem-vohu.png);
-        background-size: cover;
-        background-position: center;
-      "
-    >
-      <!-- Overlay -->
-      <div class="absolute inset-0 bg-black/70 z-10"></div>
-
-      <!-- Content -->
-      <div
-        class="relative z-20 max-w-[1440px] grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-6 lg:gap-8"
+      <!-- Testimonials -->
+      <section
+        id="testimonials"
+        class="relative px-4 w-full flex justify-center items-center sm:px-6 md:px-10 lg:px-16 xl:px-[135px] py-10 md:py-16 xl:py-20"
+        style="
+          background-image: url(./assets/Venues/ashem-vohu.png);
+          background-size: cover;
+          background-position: center;
+        "
       >
-        <!-- Left Content -->
-        <div class="lg:col-span-4 p-2 md:p-6 flex flex-col justify-center">
-          <h1
-            class="text-2xl xl:text-5xl font-medium xl:leading-16 font-heading text-white mb-6"
-          >
-            They Said
+        <!-- Overlay -->
+        <div class="absolute inset-0 bg-black/70 z-10"></div>
 
-            <span class="text-5xl font-pinyon font-pinyon gradient-text">
-              Yes.
-            </span>
-
-            We Took Care of
-
-            <span class="text-5xl font-pinyon font-pinyon gradient-text">
-              the Rest.
-            </span>
-          </h1>
-
-          <p
-            class="text-base xl:text-lg leading-relaxed text-white font-light mt-6 font-jost"
-          >
-            From the very first conversation to the last dance, those who
-            celebrated with us share what it truly felt like.
-          </p>
-        </div>
-
-        <!-- Right Gallery -->
-        <div class="lg:col-span-8">
+        <!-- Content -->
+        <div
+          class="relative z-20 max-w-[1440px] grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-6 lg:gap-8"
+        >
+          <!-- Left Content -->
           <div
-            class="flex flex-col md:flex-row gap-4 md:gap-6 w-full h-auto md:h-[420px]"
+            class="lg:col-span-4 h-fit p-2 md:p-6 flex flex-col justify-center"
           >
-            <!-- Card 1 -->
-            <div
-              class="video-card group relative md:flex-1 md:hover:flex-[3] overflow-hidden cursor-pointer h-[220px] md:h-full"
-              data-video="./assets/samplevideo.mp4"
+            <h1
+              class="text-2xl xl:text-5xl xl:leading-16 font-noto font-normal text-white mb-6"
             >
-              <img
-                class="video-image w-full h-full object-cover"
-                src="./assets/Testimonials/event8.jpg"
-                alt="Wedding Video"
-              />
+              They Said
 
-              <!-- Overlay -->
+              <span
+                class="text-3xl md:text-5xl font-pinyon font-pinyon gradient-text"
+              >
+                Yes.
+              </span>
+
+              We Took Care of
+
+              <span
+                class="text-3xl md:text-5xl font-pinyon font-pinyon gradient-text"
+              >
+                the Rest.
+              </span>
+            </h1>
+
+            <p
+              class="text-base xl:text-lg leading-relaxed text-white font-light mt-6 font-jost"
+            >
+              From the very first conversation to the last dance, those who
+              celebrated with us share what it truly felt like.
+            </p>
+          </div>
+
+          <!-- Right Gallery -->
+          <div class="lg:col-span-8 h-fit">
+            <div
+              class="flex flex-col md:flex-row gap-4 md:gap-6 w-full h-auto md:h-[420px]"
+            >
+              <!-- Card 1 -->
               <div
-                class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent"
-              ></div>
+                class="video-card group relative md:flex-1 hover:border-4 border-[#d4ad68] md:hover:flex-[3] overflow-hidden cursor-pointer h-[220px] md:h-full"
+                data-video="./assets/samplevideo.mp4"
+              >
+                <img
+                  class="video-image w-full h-full object-cover"
+                  src="./assets/Testimonials/event8.jpg"
+                  alt="Wedding Video"
+                />
 
-              <!-- Play Button -->
-              <div class="play-wrapper">
-                <div class="play-btn gradient-bg">
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    viewBox="0 0 24 24"
-                    fill="white"
-                    class="w-7 h-7 ml-1"
-                  >
-                    <path d="M8 5.14v14l11-7-11-7z" />
-                  </svg>
+                <!-- Overlay -->
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent"
+                ></div>
+
+                <!-- Text -->
+                <div
+                  class="absolute bottom-5 left-5 text-white text-sm md:text-base font-semibold z-20"
+                >
+                  Parth & Riya
                 </div>
               </div>
 
-              <!-- Text -->
+              <!-- Card 2 -->
               <div
-                class="absolute bottom-5 left-5 text-white text-sm md:text-base font-semibold z-20"
+                class="video-card group relative md:flex-1 hover:border-4 border-[#d4ad68] md:hover:flex-[3] overflow-hidden cursor-pointer h-[220px] md:h-full"
+                data-video="./assets/samplevideo.mp4"
               >
-                Rohan & Aditi
-              </div>
-            </div>
+                <img
+                  class="video-image w-full h-full object-cover"
+                  src="./assets/Testimonials/event7.png"
+                  alt="Wedding Video"
+                />
 
-            <!-- Card 2 -->
-            <div
-              class="video-card group relative md:flex-1 md:hover:flex-[3] overflow-hidden cursor-pointer h-[220px] md:h-full"
-              data-video="./assets/samplevideo.mp4"
-            >
-              <img
-                class="video-image w-full h-full object-cover"
-                src="./assets/Testimonials/event7.png"
-                alt="Wedding Video"
-              />
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent"
+                ></div>
 
-              <div
-                class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent"
-              ></div>
-
-              <div class="play-wrapper">
-                <div class="play-btn gradient-bg">
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    viewBox="0 0 24 24"
-                    fill="white"
-                    class="w-7 h-7 ml-1"
-                  >
-                    <path d="M8 5.14v14l11-7-11-7z" />
-                  </svg>
+                <div
+                  class="absolute bottom-5 left-5 text-white text-sm md:text-base font-semibold z-20"
+                >
+                  Rohan & Aditi
                 </div>
               </div>
 
+              <!-- Card 3 -->
               <div
-                class="absolute bottom-5 left-5 text-white text-sm md:text-base font-semibold z-20"
+                class="video-card group relative md:flex-1 hover:border-4 border-[#d4ad68] md:hover:flex-[3] overflow-hidden cursor-pointer h-[220px] md:h-full"
+                data-video="./assets/samplevideo.mp4"
               >
-                Rohan & Aditi
-              </div>
-            </div>
+                <img
+                  class="video-image w-full h-full object-cover"
+                  src="./assets/Testimonials/Rectangle22.png"
+                  alt="Wedding Video"
+                />
 
-            <!-- Card 3 -->
-            <div
-              class="video-card group relative md:flex-1 md:hover:flex-[3] overflow-hidden cursor-pointer h-[220px] md:h-full"
-              data-video="./assets/samplevideo.mp4"
-            >
-              <img
-                class="video-image w-full h-full object-cover"
-                src="./assets/Testimonials/Rectangle22.png"
-                alt="Wedding Video"
-              />
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent"
+                ></div>
 
-              <div
-                class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent"
-              ></div>
-
-              <div class="play-wrapper">
-                <div class="play-btn gradient-bg">
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    viewBox="0 0 24 24"
-                    fill="white"
-                    class="w-7 h-7 ml-1"
-                  >
-                    <path d="M8 5.14v14l11-7-11-7z" />
-                  </svg>
+                <div
+                  class="absolute bottom-5 left-5 text-white text-sm md:text-base font-semibold z-20"
+                >
+                  Arjun & Priya
                 </div>
-              </div>
-
-              <div
-                class="absolute bottom-5 left-5 text-white text-sm md:text-base font-semibold z-20"
-              >
-                Arjun & Priya
               </div>
             </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- Video Popup -->
-    <div
+      <!-- Video Popup -->
+      <!-- <div
       id="videoPopup"
       class="fixed inset-0 bg-black/90 hidden items-center justify-center z-[9999]"
     >
@@ -1084,123 +1073,124 @@
       >
         ✕
       </button>
+    </div> -->
+
+      <!-- Why Choose Us Section -->
+      <section class="max-w-[1440px] mx-auto px-10" id="whychooseus">
+        <aside class="flex items-center justify-center w-full h-full">
+          <div class="text-center space-y-6 w-full">
+            <!-- Top Subheading -->
+            <p
+              class="font-normal font-jost gradient-text text-xs sm:text-sm uppercase tracking-widest"
+            >
+              So, Why Settle for the Ordinary ?
+            </p>
+
+            <!-- Main Heading -->
+            <div class="space-y-3 sm:space-y-4 md:space-y-5">
+              <h2
+                class="font-normal font-noto text-2xl sm:text-3xl md:text-4xl lg:text-5xl"
+              >
+                Because Any Venue Can Host.
+              </h2>
+
+              <h2
+                class="font-normal text-2xl sm:text-3xl md:text-4xl lg:text-5xl"
+              >
+                Only Della
+
+                <span
+                  class="font-normal text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-pinyon font-pinyon gradient-text"
+                >
+                  Can Transform.
+                </span>
+              </h2>
+            </div>
+
+            <!-- Description -->
+            <p
+              class="font-light text-sm sm:text-base md:text-lg text-black/70 font-subheading mx-auto leading-relaxed font-jost"
+            >
+              Hosting is easy. Transforming takes vision, craft and an obsession
+              with excellence—three things Della has spent decades perfecting.
+            </p>
+
+            <!-- Features Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-y-10 gap-x-16 mt-6">
+              <!-- Item 1 -->
+              <div>
+                <h4
+                  class="font-semibold text-lg sm:text-xl md:text-2xl font-heading gradient-text"
+                >
+                  The Sublime
+                </h4>
+
+                <p
+                  class="font-light text-xs sm:text-sm font-subheading text-black/70 mt-2"
+                >
+                  Venues that transcend architecture stages for living
+                  mythology.
+                </p>
+              </div>
+
+              <!-- Item 2 -->
+              <div>
+                <h4
+                  class="font-semibold text-lg sm:text-xl md:text-2xl font-heading gradient-text"
+                >
+                  Flawless By Design
+                </h4>
+
+                <p
+                  class="font-light text-xs sm:text-sm font-subheading text-black/70 mt-2"
+                >
+                  2,000+ staff trained in the art of invisible excellence.
+                </p>
+              </div>
+
+              <!-- Item 3 -->
+              <div>
+                <h4
+                  class="font-semibold text-lg sm:text-xl md:text-2xl font-heading gradient-text"
+                >
+                  All Honoured
+                </h4>
+
+                <p
+                  class="font-light text-xs sm:text-sm font-subheading text-black/70 mt-2"
+                >
+                  Suites ensuring every guest awakens to the same standard of
+                  luxury.
+                </p>
+              </div>
+
+              <!-- Item 4 -->
+              <div>
+                <h4
+                  class="font-semibold text-lg sm:text-xl md:text-2xl font-heading gradient-text"
+                >
+                  Your Dream Ascends
+                </h4>
+
+                <p
+                  class="font-light text-xs sm:text-sm font-subheading text-black/70 mt-2"
+                >
+                  From concept to ceremony, every nuance orchestrated with
+                  precision.
+                </p>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </section>
     </div>
-
-    <!-- Why Choose Us Section -->
-    <section class="max-w-[1440px] mx-auto px-10 mb-20" id="whychooseus">
-      <aside class="flex items-center justify-center w-full">
-        <div class="text-center space-y-6 w-full">
-          <!-- Top Subheading -->
-          <p
-            class="font-normal font-jost gradient-text text-xs sm:text-sm uppercase tracking-widest"
-          >
-            So, Why Settle for the Ordinary ?
-          </p>
-
-          <!-- Main Heading -->
-          <div class="space-y-3 sm:space-y-4 md:space-y-5">
-            <h2
-              class="font-normal text-2xl sm:text-3xl md:text-4xl lg:text-5xl"
-            >
-              Because Any Venue Can Host.
-            </h2>
-
-            <h2
-              class="font-normal text-2xl sm:text-3xl md:text-4xl lg:text-5xl"
-            >
-              Only Della
-
-              <span
-                class="font-normal text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-pinyon font-pinyon gradient-text"
-              >
-                Can Transform.
-              </span>
-            </h2>
-          </div>
-
-          <!-- Description -->
-          <p
-            class="font-light text-sm sm:text-base md:text-lg text-black/70 font-subheading mx-auto leading-relaxed font-jost"
-          >
-            Hosting is easy. Transforming takes vision, craft and an obsession
-            with excellence—three things Della has spent decades perfecting.
-          </p>
-
-          <!-- Features Grid -->
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-y-10 gap-x-16 mt-6">
-            <!-- Item 1 -->
-            <div>
-              <h4
-                class="font-semibold text-lg sm:text-xl md:text-2xl font-heading gradient-text"
-              >
-                The Sublime
-              </h4>
-
-              <p
-                class="font-light text-xs sm:text-sm font-subheading text-black/70 mt-2"
-              >
-                Venues that transcend architecture stages for living mythology.
-              </p>
-            </div>
-
-            <!-- Item 2 -->
-            <div>
-              <h4
-                class="font-semibold text-lg sm:text-xl md:text-2xl font-heading gradient-text"
-              >
-                Flawless By Design
-              </h4>
-
-              <p
-                class="font-light text-xs sm:text-sm font-subheading text-black/70 mt-2"
-              >
-                2,000+ staff trained in the art of invisible excellence.
-              </p>
-            </div>
-
-            <!-- Item 3 -->
-            <div>
-              <h4
-                class="font-semibold text-lg sm:text-xl md:text-2xl font-heading gradient-text"
-              >
-                All Honoured
-              </h4>
-
-              <p
-                class="font-light text-xs sm:text-sm font-subheading text-black/70 mt-2"
-              >
-                Suites ensuring every guest awakens to the same standard of
-                luxury.
-              </p>
-            </div>
-
-            <!-- Item 4 -->
-            <div>
-              <h4
-                class="font-semibold text-lg sm:text-xl md:text-2xl font-heading gradient-text"
-              >
-                Your Dream Ascends
-              </h4>
-
-              <p
-                class="font-light text-xs sm:text-sm font-subheading text-black/70 mt-2"
-              >
-                From concept to ceremony, every nuance orchestrated with
-                precision.
-              </p>
-            </div>
-          </div>
-        </div>
-      </aside>
-    </section>
-
     <!-- Footer -->
-    <footer class="bg-black w-full">
+    <footer class="bg-black w-full mt-10 sm:mt-16 lg:mt-20">
       <div
-        class="bg-black text-white py-8 sm:py-16 px-10 w-full space-y-10 max-w-[1440px] mx-auto"
+        class="bg-black text-white p-10 w-full space-y-6 max-w-[1440px] mx-auto"
       >
         <aside
-          class="w-full grid grid-cols-7 max-xl:grid-rows-2 max-xl:grid-cols-4 max-sm:grid-cols-1 max-sm:gap-4 justify-between items-center px-4 sm:px-8 lg:px-10 py-8 text-center"
+          class="w-full grid grid-cols-7 max-xl:grid-rows-2 max-xl:grid-cols-4 max-sm:grid-cols-1 max-sm:gap-4 justify-between items-center px-4 sm:px-8 lg:px-10 text-center"
         >
           <!-- Logo -->
           <div
@@ -1216,7 +1206,7 @@
           <!-- First Links -->
           <a href="#home" class="max-xl:row-span-1">
             <h4
-              class="font-bold text-sm text-center md:text-left sm:text-base md:text-lg lg:text-xl text-nowrap overflow-hidden text-ellipsis cursor-pointer font-footer hover:opacity-80 transition"
+              class="font- text-sm text-center md:text-left sm:text-base md:text-lg lg:text-xl text-nowrap overflow-hidden text-ellipsis cursor-pointer font-noto hover:opacity-80 transition"
             >
               Home
             </h4>
@@ -1224,7 +1214,7 @@
 
           <a href="#whoweare" class="max-xl:row-span-1">
             <h4
-              class="font-bold text-sm text-center md:text-left sm:text-base md:text-lg lg:text-xl text-nowrap overflow-hidden text-ellipsis cursor-pointer font-footer hover:opacity-80 transition"
+              class="font- text-sm text-center md:text-left sm:text-base md:text-lg lg:text-xl text-nowrap overflow-hidden text-ellipsis cursor-pointer font-noto hover:opacity-80 transition"
             >
               Who We Are
             </h4>
@@ -1232,7 +1222,7 @@
 
           <a href="#venues" class="max-xl:row-span-1">
             <h4
-              class="font-bold text-sm text-center md:text-left sm:text-base md:text-lg lg:text-xl text-nowrap overflow-hidden text-ellipsis cursor-pointer font-footer hover:opacity-80 transition"
+              class="font- text-sm text-center md:text-left sm:text-base md:text-lg lg:text-xl text-nowrap overflow-hidden text-ellipsis cursor-pointer font-noto hover:opacity-80 transition"
             >
               Venues
             </h4>
@@ -1241,7 +1231,7 @@
           <!-- Second Links -->
           <a href="#gallery" class="max-xl:row-span-1">
             <h4
-              class="font-bold text-sm text-center md:text-left sm:text-base md:text-lg lg:text-xl text-nowrap overflow-hidden text-ellipsis cursor-pointer font-footer hover:opacity-80 transition"
+              class="font- text-sm text-center md:text-left sm:text-base md:text-lg lg:text-xl text-nowrap overflow-hidden text-ellipsis cursor-pointer font-noto hover:opacity-80 transition"
             >
               Gallery
             </h4>
@@ -1249,7 +1239,7 @@
 
           <a href="#testimonials" class="max-xl:row-span-1">
             <h4
-              class="font-bold text-sm text-center md:text-left sm:text-base md:text-lg lg:text-xl text-nowrap overflow-hidden text-ellipsis cursor-pointer font-footer hover:opacity-80 transition"
+              class="font- text-sm text-center md:text-left sm:text-base md:text-lg lg:text-xl text-nowrap overflow-hidden text-ellipsis cursor-pointer font-noto hover:opacity-80 transition"
             >
               Testimonials
             </h4>
@@ -1257,23 +1247,23 @@
 
           <a href="#whychooseus" class="max-xl:row-span-1">
             <h4
-              class="font-bold text-sm text-center md:text-left sm:text-base md:text-lg lg:text-xl text-nowrap overflow-hidden text-ellipsis cursor-pointer font-footer hover:opacity-80 transition"
+              class="font- text-sm text-center md:text-left sm:text-base md:text-lg lg:text-xl text-nowrap overflow-hidden text-ellipsis cursor-pointer font-noto hover:opacity-80 transition"
             >
               Why Choose Us
             </h4>
           </a>
         </aside>
 
-        <hr class="my-6 border-gray-700 mx-4 sm:mx-10" />
+        <hr class="border-gray-700 mx-4 sm:mx-10" />
 
         <div
-          class="text-center text-xs sm:text-sm font-normal pt-10 px-4 font-footer-small space-y-2"
+          class="text-center text-xs sm:text-sm font-normal px-4 font-noto-small space-y-2"
         >
           <p>2026 Della Group. All Right Reserved.</p>
 
           <p>
             Thoughtfully Curated & Marketed By
-            <span class="font-bold text-sm font-footer-small"> Osumare </span>
+            <span class="font-bold text-sm font-noto-small"> Osumare </span>
           </p>
         </div>
       </div>

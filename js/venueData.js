@@ -8,7 +8,7 @@ const venues = [
 
     type: "indoor",
 
-    heroImage: "./assets/Venues/ballroom.jpg",
+    heroImage: "./assets/Venues/ashem-vohu.png",
 
     description:
       "The Ballroom at Della offers a sophisticated setting for weddings and premium celebrations with luxurious interiors and grand ambience.",
@@ -59,6 +59,9 @@ const venues = [
       "./assets/Details/otherImage5.png",
     ],
   },
+ 
+
+
 
   {
     id: "ballroom-lawn",

@@ -2,19 +2,23 @@
 // HERO SECTION JAVASCRIPT
 // ===============================
 
+
+
 // Elements
 const hamburgerBtn = document.querySelector(".sm\\:hidden .bg-black");
 const hamburgerMenu = document.querySelector(
   ".sm\\:hidden .absolute.z-10"
 );
 
-const connectBtn = document.querySelector(
-  'button img[src="/assets/connect.png"]'
+const connectBtn = document.getElementById(
+  'connectBtn'
 );
 
-const connectOptions = document.querySelector(
-  ".absolute.bottom-10 .flex.flex-col.gap-3"
+const connectOptions = document.getElementById(
+  "connectOptions"
 );
+
+console.log(connectBtn,connectOptions)
 
 const planWeddingBtns = document.querySelectorAll(
   ".plan-wedding-btn"
@@ -102,7 +106,7 @@ const exploreBtns = document.querySelectorAll(".explore-btn");
 
 exploreBtns.forEach((btn) => {
   btn.addEventListener("click", () => {
-    window.location.href = "/about.html";
+    window.location.href = "/#venues";
   });
 });
 
@@ -279,16 +283,28 @@ if (form) {
     // SUCCESS
     // ===============================
 
-    if (isValid) {
-      console.log({
-        name,
-        email,
-        phone,
-        budget,
-        weddingDate,
-        guests,
-        message,
-      });
+if (isValid) {
+
+  const formData = new FormData();
+
+  formData.append("name", name);
+  formData.append("email", email);
+  formData.append("phone", phone);
+  formData.append("budget", budget);
+  formData.append("weddingDate", weddingDate);
+  formData.append("guests", guests);
+  formData.append("message", message);
+
+  fetch(
+    "https://script.google.com/macros/s/AKfycbyzs0nRUY7I2utwPlBh5zJ-rcHm6mbh17w6e2RMgEZ2gmvKAFqtpFBbj2rCMruatNI7/exec",
+    {
+      method: "POST",
+      body: formData,
+    }
+  )
+    .then((res) => res.text())
+
+    .then((data) => {
 
       alert("Form submitted successfully!");
 
@@ -297,6 +313,22 @@ if (form) {
       formModal.classList.add("hidden");
 
       document.body.style.overflow = "auto";
-    }
+
+      console.log(data);
+    })
+
+    .catch((err) => {
+
+      console.log(err);
+
+      alert("Something went wrong!");
+
+    });
+}
   });
 }
+
+
+// form 
+
+// https://script.google.com/macros/s/AKfycbzZd2bVta0S0esggDv4ZD2boCcrpYwdyet7phOlHhAvV8LJcU6Wu-wCzwJLVZAAOdth/exec
