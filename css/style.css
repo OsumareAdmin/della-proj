@@ -17,35 +17,49 @@ body {
 }
 
 .gradient-text {
-  background: linear-gradient(90deg, #aa7215 0%, #d4ad68 100%);
-
-  background-clip: text;
+  background: linear-gradient(90deg, #D4AD68 0%, #AA7215 100%);
+  -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.custom-section-bg {
+  background-color: #000;
+
+  background-image:
+    radial-gradient(circle at center,
+      rgba(246, 200, 124, 0.14) 0%,
+      rgba(246, 200, 124, 0.08) 35%,
+      rgba(246, 200, 124, 0.02) 60%,
+      rgba(246, 200, 124, 0) 100%);
+
+  border-top: 1px solid rgba(246, 200, 124, 0.24);
+  border-bottom: 1px solid rgba(246, 200, 124, 0.24);
+
+  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.25);
+
+  position: relative;
+  overflow: hidden;
 }
 
 .dark-bg {
-  background: linear-gradient(
-    180deg,
-    rgba(0, 0, 0, 0) 0%,
-    rgba(0, 0, 0, 0.72) 100%
-  );
+  background: linear-gradient(180deg,
+      rgba(0, 0, 0, 0) 0%,
+      rgba(0, 0, 0, 0.72) 100%);
 }
 
 .about-hero-bg {
-  background: linear-gradient(
-    180deg,
-    rgba(0, 0, 0, 0.72) -68.03%,
-    rgba(0, 0, 0, 0) 100%
-  );
+  background: linear-gradient(180deg,
+      rgba(0, 0, 0, 0.72) -68.03%,
+      rgba(0, 0, 0, 0) 100%);
 }
 
 .count-bg {
-  background: radial-gradient(
-      57.83% 477.75% at 50% 50%,
+  background: radial-gradient(57.83% 477.75% at 50% 50%,
       rgba(246, 200, 124, 0.09) 60%,
-      rgba(246, 200, 124, 0) 100%
-    )
-    /* warning: gradient uses a rotation that is not supported by CSS and may not behave as expected */;
+      rgba(246, 200, 124, 0) 100%)
+    /* warning: gradient uses a rotation that is not supported by CSS and may not behave as expected */
+  ;
 }
 
 .hide-scrollbar::-webkit-scrollbar {
@@ -53,8 +67,10 @@ body {
 }
 
 .hide-scrollbar {
-  -ms-overflow-style: none; /* IE and Edge */
-  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none;
+  /* IE and Edge */
+  scrollbar-width: none;
+  /* Firefox */
 }
 
 .scroll-container {
@@ -86,6 +102,7 @@ body {
     transform: translateX(-50%);
   }
 }
+
 .video-card {
   transition: all 0.5s ease;
 }
@@ -154,7 +171,7 @@ body {
 
 .small-card {
   width: 380px;
-  height: 290px;
+  height: 320px;
   transition: 0.4s ease;
 }
 
@@ -164,7 +181,7 @@ body {
 
 .large-card {
   width: 570px;
-  height: 290px;
+  height: 350px;
 }
 
 /* Marquee Animation */

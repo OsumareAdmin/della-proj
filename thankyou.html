@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thank You | Della Weddings</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+Display:wght@400;500&family=Pinyon+Script&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        background-color: #ffffff;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Noto Sans Display", sans-serif;
+      }
+
+      .container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 28px;
+        text-align: center;
+        padding: 40px 20px;
+      }
+
+      /* Logo */
+      .logo {
+        width: 90px;
+        height: auto;
+      }
+
+      /* Heading */
+      .heading {
+        font-size: clamp(28px, 5vw, 52px);
+        font-weight: 400;
+        color: #1a1a1a;
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+        line-height: 1.2;
+      }
+
+      .heading-script {
+        font-family: "Pinyon Script", cursive;
+        font-size: clamp(36px, 6vw, 64px);
+        background: linear-gradient(90deg, #d4ad68 0%, #aa7215 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        line-height: 1.1;
+      }
+
+      /* Subtext */
+      .subtext {
+        font-size: clamp(14px, 2vw, 17px);
+        color: #555;
+        font-weight: 400;
+        max-width: 520px;
+        line-height: 1.6;
+      }
+
+      /* Button */
+      .btn-home {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        background: linear-gradient(90deg, #d4ad68 0%, #aa7215 100%);
+        color: #fff;
+        font-family: "Noto Sans Display", sans-serif;
+        font-size: 16px;
+        font-weight: 500;
+        padding: 14px 40px;
+        border: none;
+        cursor: pointer;
+        text-decoration: none;
+        letter-spacing: 0.02em;
+        transition: opacity 0.2s ease;
+      }
+
+      .btn-home:hover {
+        opacity: 0.88;
+      }
+
+      .btn-home svg {
+        width: 16px;
+        height: 16px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <!-- Logo -->
+      <img
+        class="logo"
+        src="./assets/della-wedding-new-logo-black.png"
+        alt="Della Weddings Logo"
+      />
+
+      <!-- Heading -->
+      <h1 class="heading">
+        Thank you for
+        <span class="heading-script">Choosing Della.</span>
+      </h1>
+
+      <!-- Subtext -->
+      <p class="subtext">
+        We are honoured to be considered for your special day. Expect to hear
+        from us very soon.
+      </p>
+
+      <!-- Button -->
+      <a href="./index.html" class="btn-home">
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M15 18l-6-6 6-6" />
+        </svg>
+        Back To Home
+      </a>
+    </div>
+  </body>
+</html>

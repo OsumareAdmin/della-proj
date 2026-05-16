@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <title>Della</title>
+    <title>Luxury Destination Wedding Venues in India | Della Resorts</title>
 
     <!-- Google fonts  -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -44,15 +44,18 @@
     <div class="flex flex-col items-center gap-10 sm:gap-16 lg:gap-20 w-full">
       <!-- Hero  -->
       <section class="w-full">
-        <section class="h-screen min-h-[500px] w-full hero">
+        <div class="h-screen min-h-[800px] w-full hero">
           <!-- Video -->
-
-          <div class="absolute w-full h-full flex flex-col items-center">
+          <div
+            class="absolute w-full min-h-full flex flex-col items-center z-10"
+          >
             <!-- Header -->
-            <div class="flex-1 flex flex-col w-full h-full relative">
+            <div
+              class="h-screen min-h-[800px] flex-1 flex flex-col w-full h-full relative"
+            >
               <!-- Overlay -->
               <div
-                class="absolute top-0 z-10 left-0 w-full h-full bg-black/70"
+                class="absolute top-0 z-0 left-0 w-full h-full bg-black/60 pointer-events-none"
               ></div>
 
               <video
@@ -60,11 +63,11 @@
                 muted
                 playsinline
                 loop
-                class="absolute top-0 left-0 w-full h-full object-cover"
+                class="absolute top-0 left-0 w-full h-full object-cover z-[-1]"
                 src="/assets/Venues/HeroVideo.mp4"
               ></video>
               <header
-                class="w-full flex relative z-50 items-center justify-between py-3 px-20 max-md:px-10 max-sm:px-4"
+                class="w-full flex relative z-[999] items-center justify-between py-3 px-20 max-md:px-10 max-sm:px-4"
               >
                 <!-- Logo -->
                 <img
@@ -102,7 +105,6 @@
                     class="plan-wedding-btn flex items-center justify-center text-base max-sm:text-sm bg-black px-6 py-3 max-sm:px-3 max-sm:py-2 h-fit gap-3"
                   >
                     <span class="gradient-text">Plan My Wedding</span>
-
                     <svg
                       width="8"
                       height="14"
@@ -133,42 +135,50 @@
                 </div>
 
                 <!-- Mobile Hamburger -->
-                <div class="p-px gradient-bg sm:hidden">
+                <!-- Mobile Hamburger -->
+                <div class="p-px gradient-bg sm:hidden relative z-[9999]">
                   <div class="bg-black p-2 relative">
-                    <!-- Hamburger Icon -->
-                    <svg
-                      xmlns="http://www.w3.org/2000/svg"
-                      class="w-6 h-6 text-[#d4ad68]"
-                      fill="none"
-                      viewBox="0 0 24 24"
-                      stroke="currentColor"
-                    >
-                      <path
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        stroke-width="2"
-                        d="M4 6h16M4 12h16M4 18h16"
-                      />
-                    </svg>
-
-                    <!-- Menu -->
-                    <div
-                      class="p-px gradient-bg absolute z-10 top-[115%] right-0 hidden"
-                    >
-                      <div
-                        class="bg-black text-[#d4ad68] p-4 flex flex-col gap-2"
+                    <!-- Hamburger Button -->
+                    <button id="mobileMenuBtn">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        class="w-6 h-6 text-[#d4ad68]"
+                        fill="none"
+                        viewBox="0 0 24 24"
+                        stroke="currentColor"
                       >
-                        <button
-                          class="explore-btn gradient-text text-nowrap hover:underline flex gap-3 items-center justify-between"
-                        >
-                          Explore Venues →
-                        </button>
+                        <path
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          d="M4 6h16M4 12h16M4 18h16"
+                        />
+                      </svg>
+                    </button>
 
-                        <button
-                          class="plan-wedding-btn gradient-text text-nowrap hover:underline flex gap-3 items-center justify-between"
+                    <!-- Popup -->
+                    <div
+                      id="mobileMenu"
+                      class="absolute top-[115%] right-0 hidden z-[9999]"
+                    >
+                      <div class="p-px gradient-bg rounded-md">
+                        <div
+                          class="bg-black text-[#d4ad68] p-4 flex flex-col gap-4 min-w-[220px] rounded-md"
                         >
-                          Plan My Wedding →
-                        </button>
+                          <a href="#venues">
+                            <button
+                              class="explore-btn gradient-text text-nowrap hover:underline flex gap-3 items-center justify-between"
+                            >
+                              Explore Venues →
+                            </button>
+                          </a>
+
+                          <button
+                            class="plan-wedding-btn gradient-text text-nowrap hover:underline flex gap-3 items-center justify-between"
+                          >
+                            Plan My Wedding →
+                          </button>
+                        </div>
                       </div>
                     </div>
                   </div>
@@ -176,9 +186,9 @@
               </header>
 
               <!-- Line -->
-              <div
+              <!-- <div
                 class="line relative z-50 bg-white h-[2px] w-full opacity-50"
-              ></div>
+              ></div> -->
 
               <!-- Middle Content -->
               <div
@@ -186,7 +196,7 @@
               >
                 <div class="flex flex-col items-center gap-3">
                   <h3
-                    class="gradient-text text-center text-sm uppercase tracking-[0.32em]"
+                    class="gradient-text text-center text-base uppercase tracking-[0.32em]"
                   >
                     Della Weddings & Celebrations
                   </h3>
@@ -213,7 +223,7 @@
             </div>
             <!-- Bottom Line -->
             <div
-              class="flex max-md:flex-wrap justify-evenly bg-black w-full py-10 max-sm:py-4 max-sm:px-2 drop-shadow-sm border border-x-0 border-b-0 border-t-[#D4AD68]"
+              class="custom-section-bg flex max-md:flex-wrap justify-evenly w-full py-10 max-sm:py-4 max-sm:px-2"
             >
               <div
                 class="gradient-text max-md:w-1/2 text-center max-md:py-4 max-sm:py-2 max-sm:text-[10px] max-xl:text-xs uppercase tracking-[0.32em]"
@@ -236,14 +246,16 @@
               >
                 Dining & Cuisine
               </div>
+
               <div class="max-md:hidden h-6 w-px gradient-bg"></div>
+
               <div
                 class="gradient-text max-md:w-1/2 text-center max-md:py-4 max-sm:py-2 max-sm:text-[10px] max-xl:text-xs uppercase tracking-[0.32em]"
               >
                 Bespoke Stays
               </div>
             </div>
-
+           
             <!-- Connect -->
             <div
               class="connectBtn static z-50 flex flex-col gap-3 max-sm:gap-2 absolute bottom-[150px] right-10 max-sm:bottom-[140px] max-sm:right-4 max-md:bottom-6 max-md:right-6"
@@ -533,7 +545,7 @@
               </form>
             </div>
           </div>
-        </section>
+        </div>
       </section>
 
       <!-- Who We Are  -->
@@ -544,12 +556,12 @@
         <!-- Text -->
         <div class="text-center space-y-4 md:space-y-5 w-full">
           <h2
-            class="font-normal font-jost font-subheading text-xs sm:text-sm uppercase gradient-text p-2 md:p-0 tracking-widest"
+            class="font-normal font-jost font-subheading text-base uppercase gradient-text p-2 md:p-0 tracking-widest"
           >
             With Opulence That outlasts occasions
           </h2>
           <h2
-            class="font-normal font-heading text-2xl sm:text-3xl md:text-4xl lg:text-5xl leading-snug"
+            class="font-normal font-heading text-2xl sm:text-3xl md:text-4xl lg:text-[64px] leading-snug"
           >
             Your
             <span
@@ -564,7 +576,7 @@
             </span>
           </h2>
           <h2
-            class="font-light text-sm sm:text-base md:text-lg text-black/70 font-subheading mx-auto leading-relaxed"
+            class="font-light text-sm sm:text-base md:text-lg text-black/50 font-subheading mx-auto leading-relaxed"
           >
             At Della Resorts, every wedding is personal, every detail
             intentional, crafted so you experience the day exactly as you always
@@ -623,24 +635,22 @@
       <!-- Venues  -->
       <section class="px-4 sm:px-6 md:px-10 lg:px-16 xl:px-[135px]" id="venues">
         <!-- Top Section -->
-        <div class="flex justify-between items-start mb-6">
-          <div>
-            <p class="text-xs tracking-[4px] text-[#C9A14A] mb-2">
-              SPACES THAT SPEAK FOR THEMSELVES
-            </p>
+        <div class="flex justify-between flex-col items-start gap-4">
+          <p class="text-base tracking-[4px] gradient-text mb-2">
+            SPACES THAT SPEAK FOR THEMSELVES
+          </p>
 
-            <h2 class="text-black font-noto text-3xl md:text-5xl">
-              <span class="font-pinyon gradient-text"> Every Venue, </span>
-              A Stage for Your Story
-            </h2>
-          </div>
+          <h2 class="text-black font-noto text-3xl md:text-[64px]">
+            <span class="font-pinyon gradient-text"> Every Venue, </span>
+            A Stage for Your Story
+          </h2>
         </div>
 
         <!-- Description + Tabs -->
         <div
-          class="flex flex-col lg:flex-row lg:justify-between lg:items-center gap-6 lg:gap-8 mb-6 lg:mb-8"
+          class="flex flex-col lg:flex-row lg:justify-between lg:items-center gap-6 lg:gap-8 mt-4 mb-6 lg:mb-8"
         >
-          <p class="text-gray-500 font-jost">
+          <p class="text-gray-500 font-jost text-base">
             Nestled across 50 acres of lush landscape, our venues range from
             grand celebration lawns to dramatic cave settings. Each one designed
             to fit your vision.
@@ -683,7 +693,7 @@
           >
             <p
               id="venueType"
-              class="text-sm gradient-text font-normal tracking-[32%] uppercase opacity-80"
+              class="text-base gradient-text font-normal tracking-[32%] uppercase opacity-90"
             >
               indoor
             </p>
@@ -705,7 +715,7 @@
           </div>
 
           <!-- Left Arrow -->
-          <button
+          <!-- <button
             id="prevBtn"
             class="absolute z-20 rotate-180 cursor-pointer text-2xl left-6 bottom-1/4 -translate-y-1/2 w-10 h-10 gradient-bg rounded-full flex items-center justify-center text-black"
           >
@@ -721,10 +731,10 @@
                 fill="black"
               />
             </svg>
-          </button>
+          </button> -->
 
           <!-- Right Arrow -->
-          <button
+          <!-- <button
             id="nextBtn"
             class="absolute z-20 cursor-pointer text-2xl gradient-bg right-6 bottom-1/4 -translate-y-1/2 w-10 h-10 rounded-full flex items-center justify-center text-black"
           >
@@ -740,7 +750,7 @@
                 fill="black"
               />
             </svg>
-          </button>
+          </button> -->
 
           <!-- Dots -->
           <div
@@ -815,14 +825,13 @@
         <!-- Header -->
         <header class="max-sm:px-6 flex flex-col gap-2">
           <h3
-            class="uppercase font-subheading gradient-text font-jost max-sm:text-xs tracking-[32%] max-sm:tracking-[16%] text-center"
+            class="uppercase font-subheading gradient-text font-jost max-sm:text-base tracking-[32%] max-sm:tracking-[16%] text-center"
           >
             Where Love, at Last, Comes into its Fullness
           </h3>
 
-          <h2 class="font-noto text-center text-3xl md:text-5xl">
+          <h2 class="font-noto text-center text-3xl md:text-[64px] mt-4">
             A Canvas of Occasions Crafted
-
             <span class="font-pinyon gradient-text"> The Della Way </span>
           </h2>
         </header>
@@ -951,20 +960,20 @@
             class="lg:col-span-4 h-fit p-2 md:p-6 flex flex-col justify-center"
           >
             <h1
-              class="text-2xl xl:text-5xl xl:leading-16 font-noto font-normal text-white mb-6"
+              class="text-white font-noto text-4xl md:text-[64px] leading-[1.1] mt-4 text-center md:text-left"
             >
               They Said
-
               <span
-                class="text-3xl md:text-5xl font-pinyon font-pinyon gradient-text"
+                class="font-pinyon italic gradient-text text-5xl md:text-[72px] inline-block mx-2"
               >
                 Yes.
               </span>
 
-              We Took Care of
+              <br class="hidden md:block" />
 
+              We Took Care of
               <span
-                class="text-3xl md:text-5xl font-pinyon font-pinyon gradient-text"
+                class="font-pinyon italic gradient-text text-5xl md:text-[72px] inline-block ml-2"
               >
                 the Rest.
               </span>
@@ -1081,21 +1090,23 @@
           <div class="text-center space-y-6 w-full">
             <!-- Top Subheading -->
             <p
-              class="font-normal font-jost gradient-text text-xs sm:text-sm uppercase tracking-widest"
+              class="font-normal font-jost gradient-text text-xs sm:text-base uppercase tracking-widest"
             >
               So, Why Settle for the Ordinary ?
             </p>
 
             <!-- Main Heading -->
-            <div class="space-y-3 sm:space-y-4 md:space-y-5">
+            <div
+              class="space-y-3 sm:space-y-4 md:space-y-5 flex flex-col gap-4"
+            >
               <h2
-                class="font-normal font-noto text-2xl sm:text-3xl md:text-4xl lg:text-5xl"
+                class="font-normal font-noto text-2xl sm:text-3xl md:text-4xl lg:text-[64px]"
               >
                 Because Any Venue Can Host.
               </h2>
 
               <h2
-                class="font-normal text-2xl sm:text-3xl md:text-4xl lg:text-5xl"
+                class="font-normal text-2xl sm:text-3xl md:text-4xl lg:text-[64px]"
               >
                 Only Della
 
@@ -1268,6 +1279,7 @@
         </div>
       </div>
     </footer>
+
     <script src="./js/venueData.js"></script>
     <script src="./js/venues.js"></script>
     <script src="./js/count.js"></script>

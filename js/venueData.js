@@ -59,9 +59,6 @@ const venues = [
       "./assets/Details/otherImage5.png",
     ],
   },
- 
-
-
 
   {
     id: "ballroom-lawn",
